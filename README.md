@@ -80,3 +80,5 @@ Primary and educational links are listed per memory profile and in [docs/report.
 ## Interface structure
 
 The navigation follows the Virtual Labs experiment flow: Aim, Theory, Pre-test, Procedure, Simulation, Post-test, and References. Memory exploration, comparisons, analytics, and the classification quiz are grouped as supporting tools. The design uses a compact institutional header, persistent section tabs, a clear experiment title and breadcrumb, focused content panels, and a consistent footer. This was informed by the [DAA Virtual Lab home page](https://daa-dei.vlabs.ac.in/) and its [experiment section navigation](https://daa-dei.vlabs.ac.in/exp/divide-conquer-sorting/).
+
+Color tokens now match the reference lab's shared theme: Virtual Labs blue (#2c99ce), Bootstrap link blue (#337ab7), orange divider (#ff6600), green interaction state (#77bb41), cyan accent (#3ec1d5), white content canvas and near-black footer (#111). Open Sans and Raleway are used with local fallbacks, consistent with the reference stylesheet.

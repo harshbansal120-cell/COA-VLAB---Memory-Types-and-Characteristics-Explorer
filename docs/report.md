@@ -69,3 +69,5 @@ Manufacturer category pages establish technology context; a device datasheet is 
 
 
 The experiment navigation pattern was informed by the [DAA Virtual Lab](https://daa-dei.vlabs.ac.in/) home page and a representative [sorting experiment](https://daa-dei.vlabs.ac.in/exp/divide-conquer-sorting/), whose recurring sections include Aim, Theory, Pretest, Procedure, Simulation, Posttest and References. This project adapts that information architecture to the memory lab and keeps the explorer, comparison, analytics and selection tools accessible as supporting modules.
+
+The shared color system follows the reference stylesheet: Virtual Labs blue (#2c99ce), link blue (#337ab7), orange section divider (#ff6600), green hover state (#77bb41), cyan accent (#3ec1d5), white content background, and near-black footer (#111). Open Sans and Raleway are loaded with fallback fonts.
