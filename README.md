@@ -76,3 +76,7 @@ vercel.json
 ## References
 
 Primary and educational links are listed per memory profile and in [docs/report.md](docs/report.md). This includes Micron SRAM/DRAM references, JEDEC standards, flash manufacturer documentation, and HDD/tape references. Refer to a specific component datasheet for guaranteed values.
+
+## Interface structure
+
+The navigation follows the Virtual Labs experiment flow: Aim, Theory, Pre-test, Procedure, Simulation, Post-test, and References. Memory exploration, comparisons, analytics, and the classification quiz are grouped as supporting tools. The design uses a compact institutional header, persistent section tabs, a clear experiment title and breadcrumb, focused content panels, and a consistent footer. This was informed by the [DAA Virtual Lab home page](https://daa-dei.vlabs.ac.in/) and its [experiment section navigation](https://daa-dei.vlabs.ac.in/exp/divide-conquer-sorting/).

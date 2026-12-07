@@ -1,7 +1,7 @@
-# Project Report — Memory Types and Characteristics Explorer
+ï»¿# Project Report â€” Memory Types and Characteristics Explorer
 
-**EEM713 Computer Architecture · Problem Statement 11**  
-**Virtual Lab report · Static frontend implementation**
+**EEM713 Computer Architecture Â· Problem Statement 11**  
+**Virtual Lab report Â· Static frontend implementation**
 
 ## 1. Introduction and problem statement
 
@@ -28,7 +28,7 @@ Data records include a principle, storage mechanism, volatility, access explanat
 
 `src/data.js` is the central technology dataset. `src/logic.js` contains filtering, sorting, unit conversion, quiz scoring and selection matching. `src/app.js` renders the views and connects user actions. `src/styles.css` supplies responsive layout, focus states, theme variables and mobile behavior. `index.html` defines semantic navigation and the accessible detail dialog. The deployment is static and has no API or database dependency.
 
-The interface uses a dark navy palette, compact sidebar navigation, readable cards and tables, and simple responsive bar visualizations. Controls are functional: navigation changes views, filters update results, cards and table links open profiles, comparison selectors update comparisons, requirement inputs recalculate results, and quizzes save attempts.
+The interface follows a virtual-lab experiment flow with a persistent section navigation for Aim, Theory, Pre-test, Procedure, Simulation, Post-test and References, plus a separate tool group. A light institutional palette, restrained navy and teal accents, readable cards and tables, and responsive bar visualizations keep the content focused. Controls are functional: navigation changes views, filters update results, cards and table links open profiles, comparison selectors update comparisons, requirement inputs recalculate results, and quizzes save attempts.
 
 ## 5. Functional modules
 
@@ -40,7 +40,7 @@ Automated checks are dependency-free and run with `npm test`. They assert datase
 
 **Filter calculation:** Flash Memory AND Non-volatile. NOR and NAND satisfy both; all other nine records fail the family criterion. Expected and logic result: `nor`, `nand`.
 
-**Sorting calculation:** 2.5 ns (SRAM) < 15 ns (SDRAM) < 70 ns (DRAM); NAND's representative 50 µs is 50,000 ns; disk's 10 ms is 10,000,000 ns. Tape has no scalar value and sorts last. The logic yields `sram`, `sdram`, `dram` as its first three and `tape` last.
+**Sorting calculation:** 2.5 ns (SRAM) < 15 ns (SDRAM) < 70 ns (DRAM); NAND's representative 50 Âµs is 50,000 ns; disk's 10 ms is 10,000,000 ns. Tape has no scalar value and sorts last. The logic yields `sram`, `sdram`, `dram` as its first three and `tape` last.
 
 **Quiz calculation:** Given `a,b,x` and keys `a,b,c`, exact matches are positions 1 and 2: 2/3 correct. `scoreQuiz` returns 2. The interactive quizzes display scores out of five.
 
@@ -66,3 +66,6 @@ The project makes memory classification an active exercise rather than a static 
 - Encyclopaedia Britannica, [Read-only memory](https://www.britannica.com/technology/read-only-memory).
 
 Manufacturer category pages establish technology context; a device datasheet is required for guaranteed specifications.
+
+
+The experiment navigation pattern was informed by the [DAA Virtual Lab](https://daa-dei.vlabs.ac.in/) home page and a representative [sorting experiment](https://daa-dei.vlabs.ac.in/exp/divide-conquer-sorting/), whose recurring sections include Aim, Theory, Pretest, Procedure, Simulation, Posttest and References. This project adapts that information architecture to the memory lab and keeps the explorer, comparison, analytics and selection tools accessible as supporting modules.

@@ -1,1 +1,55 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Interactive computer architecture memory technologies virtual lab"><title>Memory Atlas — Virtual Lab</title><link rel="stylesheet" href="src/styles.css"></head><body><a class="skip" href="#main">Skip to content</a><aside class="sidebar"><a class="brand" href="#overview"><span class="brandmark">M</span><span>MEMORY<br><small>ATLAS · VIRTUAL LAB</small></span></a><div class="course">EEM713 <span>COMPUTER ARCHITECTURE</span></div><nav id="nav" aria-label="Main navigation"><button data-view="overview" class="active">? <span>Overview</span></button><button data-view="explorer">? <span>Memory explorer</span></button><button data-view="compare">? <span>Compare memories</span></button><button data-view="analytics">? <span>Visual analytics</span></button><button data-view="classify">? <span>Classification lab</span></button><button data-view="learn">? <span>Learning center</span></button><button data-view="pretest">01 <span>Pre-test</span></button><button data-view="quiz">02 <span>Classification quiz</span></button><button data-view="posttest">03 <span>Post-test</span></button><button data-view="about">? <span>References / About</span></button></nav><div class="sidebottom"><span class="dot"></span> SELF-PACED LEARNING <button id="theme" class="theme" aria-label="Switch color theme">¤</button></div></aside><main id="main"><header class="topbar"><div><div class="eyebrow">VIRTUAL LAB <span>/</span> COMPUTER ARCHITECTURE</div><h1 id="pageTitle">Memory, made understandable.</h1></div><button id="continue" class="outline">Continue learning ?</button></header><div id="view"></div><footer>MEMORY ATLAS <span>Interactive learning environment · Representative values are illustrative, not device guarantees.</span></footer></main><dialog id="detail" aria-labelledby="detailTitle"><button class="close" aria-label="Close detail">×</button><div id="detailBody"></div></dialog><script type="module" src="src/app.js"></script></body></html>
+ï»¿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive computer architecture memory technologies virtual lab">
+  <meta name="theme-color" content="#173c59">
+  <title>Memory Types and Characteristics Explorer | Virtual Labs</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to experiment content</a>
+  <header class="site-head">
+    <a class="site-brand" href="#main" data-go="overview" aria-label="Memory Atlas Virtual Lab home">
+      <span class="vl-mark" aria-hidden="true">VL</span>
+      <span class="brand-copy"><strong>Virtual Labs</strong><small>COMPUTER ARCHITECTURE Â· EEM713</small></span>
+    </a>
+    <div class="head-actions">
+      <span class="head-course">Memory Types and Characteristics Explorer</span>
+      <button id="theme" class="theme" aria-label="Switch color theme">Light / dark</button>
+    </div>
+  </header>
+  <nav id="nav" class="section-nav" aria-label="Experiment sections and tools">
+    <div class="nav-group"><span class="nav-caption">EXPERIMENT</span>
+      <button data-view="overview" class="active">Aim</button>
+      <button data-view="learn">Theory</button>
+      <button data-view="pretest">Pre-test</button>
+      <button data-view="procedure">Procedure</button>
+      <button data-view="classify">Simulation</button>
+      <button data-view="posttest">Post-test</button>
+      <button data-view="about">References</button>
+    </div>
+    <div class="nav-group tools-group"><span class="nav-caption">TOOLS</span>
+      <button data-view="explorer">Explore</button>
+      <button data-view="compare">Compare</button>
+      <button data-view="analytics">Analytics</button>
+
+      <button data-view="quiz">Classification quiz</button>
+    </div>
+  </nav>
+  <main id="main">
+    <div class="breadcrumbs"><a href="#overview" data-go="overview">Virtual Lab</a><span>/</span><span>EEM713 Computer Architecture</span><span>/</span><span id="crumbCurrent">Aim</span></div>
+    <header class="pagehead">
+      <div class="pagehead-copy"><div class="eyebrow">MEMORY ORGANIZATION LAB <span>Â·</span> PROBLEM STATEMENT 11</div><h1 id="pageTitle">Memory Types and Characteristics Explorer</h1><p id="pageDesc">Study how memory technologies store, access and retain information. Begin with the learning objectives, then use the simulation tools to compare their trade-offs.</p></div>
+      <button id="continue" class="primary">Continue the experiment</button>
+    </header>
+    <div id="view"></div>
+    <footer class="site-footer"><div><strong>Virtual Labs Â· EEM713</strong><span>Memory organization learning environment</span></div><div class="footer-links"><a href="docs/report.html">Project report</a><a href="docs/verification.md">Verification</a><a href="https://github.com/harshbansal120-cell/COA-VLAB---Memory-Types-and-Characteristics-Explorer" target="_blank" rel="noopener">Source repository</a></div></footer>
+  </main>
+  <dialog id="detail" aria-labelledby="detailTitle"><button class="close" aria-label="Close detail">Close</button><div id="detailBody"></div></dialog>
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
+
+
