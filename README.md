@@ -1,6 +1,6 @@
-# Memory Types and Characteristics Explorer
+ï»¿# Memory Types and Characteristics Explorer
 
-**EEM713 – Computer Architecture · Problem Statement 11**
+**EEM713 â€“ Computer Architecture Â· Problem Statement 11**
 
 An interactive, static Virtual Lab for learning how eleven memory technologies work and how their trade-offs affect system design.
 
@@ -63,22 +63,31 @@ The selection lab uses transparent, equal-weight rule checks. It is a learning a
 ## Project structure
 
 ```text
-index.html
-src/data.js          central 11-type dataset
-src/logic.js         filters, sorting, conversion, scoring, recommendations
-src/app.js           UI and interactions
-src/styles.css       responsive design system
-tests/logic.test.js  automated checks
-docs/                report and hand calculations
+assets/vlabs-color-small-moe.jpg  credited Virtual Labs logo
+index.html                          portal and experiment shell
+src/data.js                         central 11-type memory dataset
+src/logic.js                        filters, sorting, scoring and selection rules
+src/app.js                          pages and interactions
+src/styles.css                      responsive Virtual Labs style system
+tests/logic.test.js                 automated logic checks
+docs/                               report and hand calculations
+.github/workflows/validate.yml      GitHub Actions test workflow
+package.json
 vercel.json
 ```
-
 ## References
 
 Primary and educational links are listed per memory profile and in [docs/report.md](docs/report.md). This includes Micron SRAM/DRAM references, JEDEC standards, flash manufacturer documentation, and HDD/tape references. Refer to a specific component datasheet for guaranteed values.
 
 ## Interface structure
 
-The navigation follows the Virtual Labs experiment flow: Aim, Theory, Pre-test, Procedure, Simulation, Post-test, and References. Memory exploration, comparisons, analytics, and the classification quiz are grouped as supporting tools. The design uses a compact institutional header, persistent section tabs, a clear experiment title and breadcrumb, focused content panels, and a consistent footer. This was informed by the [DAA Virtual Lab home page](https://daa-dei.vlabs.ac.in/) and its [experiment section navigation](https://daa-dei.vlabs.ac.in/exp/divide-conquer-sorting/).
+The portal-level navigation provides Introduction, Objective, List of experiments, Target Audience, Course Alignment and Feedback. Opening the experiment reveals the reference experiment structure: Aim, Theory, Pretest, Procedure, Simulation, Posttest, References, Contributors and Feedback. Explorer, comparison, analytics, selection and quiz tools appear under Simulation. This follows the [DAA Virtual Lab home page](https://daa-dei.vlabs.ac.in/) and its [experiment section navigation](https://daa-dei.vlabs.ac.in/exp/divide-conquer-sorting/). The UI uses the same Virtual Labs logo, colors, typography, breadcrumbs, left experiment menu and dark footer.
 
 Color tokens now match the reference lab's shared theme: Virtual Labs blue (#2c99ce), Bootstrap link blue (#337ab7), orange divider (#ff6600), green interaction state (#77bb41), cyan accent (#3ec1d5), white content canvas and near-black footer (#111). Open Sans and Raleway are used with local fallbacks, consistent with the reference stylesheet.
+
+
+
+
+
+
+

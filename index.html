@@ -4,53 +4,74 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Interactive computer architecture memory technologies virtual lab">
-  <meta name="theme-color" content="#2c99ce">
+  <meta name="theme-color" content="#ffffff">
   <title>Memory Types and Characteristics Explorer | Virtual Labs</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="src/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&family=Raleway:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"><link rel="stylesheet" href="src/styles.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to experiment content</a>
   <header class="site-head">
-    <a class="site-brand" href="#main" data-go="overview" aria-label="Memory Atlas Virtual Lab home">
-      <span class="vl-mark" aria-hidden="true">VL</span>
-      <span class="brand-copy"><strong>Virtual Labs</strong><small>COMPUTER ARCHITECTURE · EEM713</small></span>
-    </a>
+    <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open experiment menu" aria-expanded="false" aria-controls="sidebar"><span></span><span></span><span></span></button>
+    <a class="site-brand" href="#overview" data-portal="introduction" aria-label="Memory Types and Characteristics Explorer home"><img class="vlabs-logo" src="assets/vlabs-color-small-moe.jpg" alt="Virtual Labs, an MoE Government of India initiative"></a>
     <div class="head-actions">
-      <span class="head-course">Memory Types and Characteristics Explorer</span>
-      <button id="theme" class="theme" aria-label="Switch color theme">Light / dark</button>
+      <button id="rateButton" class="service-button" type="button" data-feedback-kind="rating">Rate this experiment</button>
+      <button id="issueButton" class="report-button" type="button" data-feedback-kind="issue">Report an issue</button>
     </div>
   </header>
-  <nav id="nav" class="section-nav" aria-label="Experiment sections and tools">
-    <div class="nav-group"><span class="nav-caption">EXPERIMENT</span>
-      <button data-view="overview" class="active">Aim</button>
-      <button data-view="learn">Theory</button>
-      <button data-view="pretest">Pre-test</button>
-      <button data-view="procedure">Procedure</button>
-      <button data-view="classify">Simulation</button>
-      <button data-view="posttest">Post-test</button>
-      <button data-view="about">References</button>
+  <nav id="portalNav" class="portal-nav" aria-label="Virtual Lab pages"><button data-portal="introduction" class="active">Introduction</button><button data-portal="objectives">Objective</button><button data-portal="experimentList">List of experiments</button><button data-portal="audience">Target Audience</button><button data-portal="alignment">Course Alignment</button><button data-portal="feedback">Feedback</button></nav>
+  <div id="breadcrumbs" class="breadcrumbs" aria-label="Breadcrumb">
+    <a href="#overview" data-portal="introduction">Computer Science and Engineering</a><span aria-hidden="true">&gt;</span>
+    <a href="#overview" data-portal="experimentList">Computer Architecture Virtual Lab</a><span aria-hidden="true">&gt;</span>
+    <span id="crumbCurrent">Aim</span>
+  </div>
+  <div id="workspace" class="workspace">
+    <div id="navBackdrop" class="nav-backdrop" hidden></div>
+    <aside id="sidebar" class="lab-sidebar" aria-label="Experiment navigation">
+      <nav id="nav" class="nav-menu">
+        <button data-view="overview" class="active">Aim</button>
+        <button data-view="learn">Theory</button>
+        <button data-view="pretest">Pretest</button>
+        <button data-view="procedure">Procedure</button>
+        <button data-view="explorer" id="simulationNav" aria-expanded="false">Simulation <span class="nav-caret">+</span></button>
+        <div id="simulationTools" class="simulation-tools" hidden>
+          <button data-view="explorer">Memory Explorer</button>
+          <button data-view="compare">Compare Memories</button>
+          <button data-view="analytics">Visual Analytics</button>
+          <button data-view="classify">Selection Lab</button>
+          <button data-view="quiz">Classification Quiz</button>
+        </div>
+        <button data-view="posttest">Posttest</button>
+        <button data-view="about">References</button>
+        <button data-view="contributors">Contributors</button>
+        <button data-view="feedback">Feedback</button>
+      </nav>
+      <div class="sidebar-course"><span>COURSE</span><strong>EEM713</strong><small>Computer Architecture</small><button id="theme" class="theme-toggle" type="button">Toggle dark mode</button></div>
+    </aside>
+    <main id="main" class="lab-main">
+      <header class="experiment-heading">
+        <h1 id="experimentTitle">Computer Architecture Virtual Lab</h1>
+        <p id="experimentSubtitle">Explore the lab introduction, objectives and experiments.</p>
+        <button id="continue" class="primary">Open the experiment</button>
+      </header>
+      <div id="view" class="markdown-body"></div>
+    </main>
+  </div>
+  <footer class="vlabs-footer">
+    <div class="footer-columns">
+      <section><h2>Community Links</h2><a href="https://www.sakshat.ac.in/" target="_blank" rel="noopener">Sakshat Portal</a><a href="https://outreach.vlabs.ac.in/" target="_blank" rel="noopener">Outreach Portal</a><a href="https://vlab.co.in/faq" target="_blank" rel="noopener">FAQ: Virtual Labs</a></section>
+      <section><h2>Contact Us</h2><span>Phone: General Information: 011-26582050</span><a href="mailto:support@vlabs.ac.in">Email: support@vlabs.ac.in</a></section>
+      <section><h2>Follow Us</h2><div class="social-links"><a class="twitter" href="https://twitter.com/TheVirtualLabs" target="_blank" rel="noopener" aria-label="Virtual Labs on Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a><a class="facebook" href="https://www.facebook.com/Virtual-Labs-IIT-Delhi-301510159983871/" target="_blank" rel="noopener" aria-label="Virtual Labs on Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a><a class="youtube" href="https://www.youtube.com/watch?v=asxRaOgk6a0" target="_blank" rel="noopener" aria-label="Virtual Labs on YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a><a class="linkedin" href="https://in.linkedin.com/in/virtual-labs-008ba9136" target="_blank" rel="noopener" aria-label="Virtual Labs on LinkedIn"><i class="fab fa-linkedin" aria-hidden="true"></i></a></div></section>
     </div>
-    <div class="nav-group tools-group"><span class="nav-caption">TOOLS</span>
-      <button data-view="explorer">Explore</button>
-      <button data-view="compare">Compare</button>
-      <button data-view="analytics">Analytics</button>
-
-      <button data-view="quiz">Classification quiz</button>
-    </div>
-  </nav>
-  <main id="main">
-    <div class="breadcrumbs"><a href="#overview" data-go="overview">Virtual Lab</a><span>/</span><span>EEM713 Computer Architecture</span><span>/</span><span id="crumbCurrent">Aim</span></div>
-    <header class="pagehead">
-      <div class="pagehead-copy"><div class="eyebrow">MEMORY ORGANIZATION LAB <span>·</span> PROBLEM STATEMENT 11</div><h1 id="pageTitle">Memory Types and Characteristics Explorer</h1><p id="pageDesc">Study how memory technologies store, access and retain information. Begin with the learning objectives, then use the simulation tools to compare their trade-offs.</p></div>
-      <button id="continue" class="primary">Continue the experiment</button>
-    </header>
-    <div id="view"></div>
-    <footer class="site-footer"><div><strong>Virtual Labs · EEM713</strong><span>Memory organization learning environment</span></div><div class="footer-links"><a href="docs/report.html">Project report</a><a href="docs/verification.md">Verification</a><a href="https://github.com/harshbansal120-cell/COA-VLAB---Memory-Types-and-Characteristics-Explorer" target="_blank" rel="noopener">Source repository</a></div></footer>
-  </main>
+    <div class="license-line">Virtual Labs reference design and logo credited to <a href="https://daa-dei.vlabs.ac.in/" target="_blank" rel="noopener">DAA Virtual Lab</a>. Licenses: <a href="https://www.gnu.org/licenses/agpl-3.0.en.html" target="_blank" rel="noopener">AGPL 3.0</a> &amp; <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank" rel="noopener">Creative Commons BY-NC-SA 4.0</a>.</div>
+  </footer>
   <dialog id="detail" aria-labelledby="detailTitle"><button class="close" aria-label="Close detail">Close</button><div id="detailBody"></div></dialog>
   <script type="module" src="src/app.js"></script>
 </body>
 </html>
+
 
 
 

@@ -28,7 +28,7 @@ Data records include a principle, storage mechanism, volatility, access explanat
 
 `src/data.js` is the central technology dataset. `src/logic.js` contains filtering, sorting, unit conversion, quiz scoring and selection matching. `src/app.js` renders the views and connects user actions. `src/styles.css` supplies responsive layout, focus states, theme variables and mobile behavior. `index.html` defines semantic navigation and the accessible detail dialog. The deployment is static and has no API or database dependency.
 
-The interface follows a virtual-lab experiment flow with a persistent section navigation for Aim, Theory, Pre-test, Procedure, Simulation, Post-test and References, plus a separate tool group. A light institutional palette, restrained navy and teal accents, readable cards and tables, and responsive bar visualizations keep the content focused. Controls are functional: navigation changes views, filters update results, cards and table links open profiles, comparison selectors update comparisons, requirement inputs recalculate results, and quizzes save attempts.
+The portal-level navigation provides Introduction, Objective, List of experiments, Target Audience, Course Alignment and Feedback. Opening the experiment reveals Aim, Theory, Pretest, Procedure, Simulation, Posttest, References, Contributors and Feedback. Explorer, comparison, analytics, selection and quiz tools are grouped under Simulation. The UI uses the reference Virtual Labs color tokens, logo, fonts, breadcrumbs, experiment sidebar and black footer. Controls are functional: navigation changes views, filters update results, cards and table links open profiles, comparison selectors update comparisons, requirement inputs recalculate results, and quizzes save attempts.
 
 ## 5. Functional modules
 
@@ -71,3 +71,5 @@ Manufacturer category pages establish technology context; a device datasheet is 
 The experiment navigation pattern was informed by the [DAA Virtual Lab](https://daa-dei.vlabs.ac.in/) home page and a representative [sorting experiment](https://daa-dei.vlabs.ac.in/exp/divide-conquer-sorting/), whose recurring sections include Aim, Theory, Pretest, Procedure, Simulation, Posttest and References. This project adapts that information architecture to the memory lab and keeps the explorer, comparison, analytics and selection tools accessible as supporting modules.
 
 The shared color system follows the reference stylesheet: Virtual Labs blue (#2c99ce), link blue (#337ab7), orange section divider (#ff6600), green hover state (#77bb41), cyan accent (#3ec1d5), white content background, and near-black footer (#111). Open Sans and Raleway are loaded with fallback fonts.
+
+
