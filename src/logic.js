@@ -2,5 +2,49 @@ export function filterMemories(data, f={}) { return data.filter(m => (!f.query |
 export function sortMemories(data, key='name', direction='asc') { const sign=direction==='desc'?-1:1; return [...data].sort((a,b)=>{let x,y;if(key==='accessTime'){x=a.accessTime.value;y=b.accessTime.value;if(x==null)return y==null?0:1;if(y==null)return -1;} else if(key==='density'){x={Low:1,Medium:2,High:3}[a.density.category];y={Low:1,Medium:2,High:3}[b.density.category];} else if(key==='cost'){x={Low:1,Medium:2,High:3}[a.costPerBit.category];y={Low:1,Medium:2,High:3}[b.costPerBit.category];} else {x=a.name.toLowerCase();y=b.name.toLowerCase();} return (x<y?-1:x>y?1:0)*sign;}); }
 export function toNanoseconds(value, unit) { if(value==null)return null; return value*({ns:1,'us':1e3,us:1e3,ms:1e6,s:1e9}[unit]??NaN); }
 export function scoreQuiz(answers, questions) { return questions.reduce((n,q,i)=>n+(answers[i]===q.answer?1:0),0); }
-export function recommend(data, requirements={}) { const criteria=[]; if(requirements.volatility)criteria.push(['volatility',m=>m.volatility===requirements.volatility,`requires ${requirements.volatility.toLowerCase()} storage`]); if(requirements.access)criteria.push(['access',m=>m.accessMethod.type===requirements.access,`${requirements.access.toLowerCase()} access`]); if(requirements.frequentWrites)criteria.push(['frequentWrites',m=>m.readWrite.write===true && !['EPROM','PROM'].includes(m.name) && !['NAND Flash','NOR Flash'].includes(m.name), 'frequent rewrites (flash has finite program/erase endurance)']); if(requirements.highDensity)criteria.push(['highDensity',m=>m.density.category==='High','high relative density']); if(requirements.fastRandomRead)criteria.push(['fastRandomRead',m=>m.accessMethod.type==='Random' && m.accessTime.value!=null && m.accessTime.value<1000,'fast random reads (<1 us representative access)']); if(requirements.rewriting)criteria.push(['rewriting',m=>m.readWrite.write===true,'rewriting capability']); if(requirements.application){const k=requirements.application;const map={cache:['sram'],main:['dram','sdram'],firmware:['nor','rom','eprom','eeprom'],archive:['tape','disk'],portable:['nand']};criteria.push(['application',m=>map[k]?.includes(m.id)??true,`application fit: ${k}`]);} return data.map(m=>{const results=criteria.map(([key,test,label])=>({key,label,match:test(m)}));const failed=results.filter(r=>!r.match);return {memory:m,score:results.length?results.filter(r=>r.match).length/results.length:1,match:failed.length===0,results,reason:failed.length?`Does not meet ${failed.map(x=>x.label).join(', ')}.`:'Meets all selected rules; compare remaining trade-offs before choosing.'};}).sort((a,b)=>Number(b.match)-Number(a.match)||b.score-a.score||a.memory.name.localeCompare(b.memory.name)); }
+function recommendationDetail(memory,key,match,requirement){
+ if(key==='volatility')return match?`${memory.name} is ${memory.volatility.toLowerCase()} and ${memory.volatility==='Volatile'?'needs power to retain its state':'retains data without power'}.`:`${memory.name} is ${memory.volatility.toLowerCase()}, but the selected requirement is ${requirement.toLowerCase()} storage. ${memory.volatility==='Volatile'?'It needs power to retain its state.':'It retains data without power.'}`;
+ if(key==='access')return match?`${memory.name} uses ${memory.accessMethod.type.toLowerCase()} access. ${memory.accessMethod.explanation}`:`The requirement is ${requirement.toLowerCase()} access; ${memory.name} uses ${memory.accessMethod.type.toLowerCase()} access. ${memory.accessMethod.explanation}`;
+ if(key==='frequentWrites'){
+  if(match)return `${memory.name} supports repeated writes. ${memory.readWrite.erase} Endurance: ${memory.endurance.display}.`;
+  if(memory.name==='PROM')return 'PROM is one-time programmable; a programmed value cannot be erased for another write.';
+  if(memory.name==='EPROM')return 'EPROM needs a whole-chip ultraviolet erase, usually out of circuit, so repeated updates are impractical.';
+  if(['NAND Flash','NOR Flash'].includes(memory.name))return `${memory.name} can be rewritten, but requires erase/program cycles and has finite endurance: ${memory.endurance.display}. This lab excludes it for the frequent-write rule.`;
+  return `${memory.name} does not meet the lab write rule. ${memory.readWrite.erase} Endurance: ${memory.endurance.display}.`;
+ }
+ if(key==='highDensity')return match?`${memory.name} is classified as high density: ${memory.density.display}.`:`${memory.name} is classified as ${memory.density.category.toLowerCase()} density (${memory.density.display}), below the selected high-density requirement.`;
+ if(key==='fastRandomRead'){
+  if(match)return `${memory.name} provides random access with a representative access time of ${memory.accessTime.display}, within the lab's under 1 us guideline.`;
+  if(memory.accessMethod.type!=='Random')return `${memory.name} uses ${memory.accessMethod.type.toLowerCase()} access, so it does not meet the fast random-read requirement. ${memory.accessMethod.explanation}`;
+  if(memory.accessTime.value==null)return `No numeric access-time value is available for ${memory.name}; its retrieval time depends on position and cannot be confirmed below 1 us.`;
+  return `The representative access time for ${memory.name} is ${memory.accessTime.display}, which does not meet the lab's under 1 us guideline.`;
+ }
+ if(key==='rewriting'){
+  if(match)return `${memory.name} supports read and write operations. ${memory.readWrite.erase}`;
+  if(memory.readWrite.write==='Once')return 'PROM is one-time programmable, so it cannot be rewritten after its initial programming.';
+  return `${memory.name} is read-only in this classification and does not support rewriting.`;
+ }
+ if(key==='application'){
+  const names={cache:'CPU cache',main:'main memory',firmware:'firmware storage',archive:'archival storage',portable:'portable mass storage'};
+  const typical=memory.applications.join(', ');
+  return match?`${memory.name} is listed for ${typical}, which fits the selected ${names[requirement]||requirement} role.`:`${memory.name} is listed for ${typical}; those typical uses do not match the selected ${names[requirement]||requirement} role.`;
+ }
+ return `${memory.name} ${match?'meets':'does not meet'} this selected rule.`;
+}
+export function recommend(data,requirements={}){
+ const criteria=[];
+ if(requirements.volatility)criteria.push(['volatility','Data retention',m=>m.volatility===requirements.volatility,requirements.volatility]);
+ if(requirements.access)criteria.push(['access','Access method',m=>m.accessMethod.type===requirements.access,requirements.access]);
+ if(requirements.frequentWrites)criteria.push(['frequentWrites','Frequent rewriting',m=>m.readWrite.write===true&&!['EPROM','PROM'].includes(m.name)&&!['NAND Flash','NOR Flash'].includes(m.name),true]);
+ if(requirements.highDensity)criteria.push(['highDensity','High density',m=>m.density.category==='High',true]);
+ if(requirements.fastRandomRead)criteria.push(['fastRandomRead','Fast random reads (under 1 us)',m=>m.accessMethod.type==='Random'&&m.accessTime.value!=null&&m.accessTime.value<1000,true]);
+ if(requirements.rewriting)criteria.push(['rewriting','Must be rewritable',m=>m.readWrite.write===true,true]);
+ const appMap={cache:['sram'],main:['dram','sdram'],firmware:['nor','rom','eprom','eeprom'],archive:['tape','disk'],portable:['nand']};
+ if(requirements.application)criteria.push(['application','Typical application',m=>appMap[requirements.application]?.includes(m.id)??true,requirements.application]);
+ return data.map(memory=>{
+  const results=criteria.map(([key,label,test,requirement])=>{const match=test(memory);return {key,label,match,explanation:recommendationDetail(memory,key,match,requirement)}});
+  const passed=results.filter(result=>result.match).length;
+  return {memory,score:results.length?passed/results.length:1,match:passed===results.length,results,reason:results.length?`${passed} of ${results.length} selected rules match.`:'No requirements selected.'};
+ }).sort((a,b)=>Number(b.match)-Number(a.match)||b.score-a.score||a.memory.name.localeCompare(b.memory.name));
+}
 
