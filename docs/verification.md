@@ -1,10 +1,12 @@
 # Verification record
 
-Run `npm test` from the repository root. The dependency-free suite currently reports **13/13 checks passed**. It covers:
+Run `npm test` from the repository root. The dependency-free suite currently reports **18/18 checks passed**. It covers:
 
 - Preservation and source presence for the original 11 assignment records.
 - Unique IDs, allowed record classifications and total entity-class counts.
 - Parent integrity, no self-parent loops, and required NAND, STT-MRAM and DDR relationships.
+- DRAM-family volatility/refresh, ROM and NAND retention, historical random/sequential access, optical recording distinctions, and abstract architecture measurement scope.
+- Repeated-update recommendation behavior, including flash support and one-time/UV erase exceptions.
 - Correct concept/device/media classification and historical maturity.
 - Combined filtering, alias and parent-name search, maturity filters and chart aggregation from the shared catalog.
 - Null-safe time sorting and unit conversion.

@@ -18,13 +18,12 @@ export function countBy(data,key) {
 }
 export function scoreQuiz(answers, questions) { return questions.reduce((n,q,i)=>n+(answers[i]===q.answer?1:0),0); }
 function recommendationDetail(memory,key,match,requirement){
- if(key==='volatility')return match?`${memory.name} is ${memory.volatility.toLowerCase()} and ${memory.volatility==='Volatile'?'needs power to retain its state':'retains data without power'}.`:`${memory.name} is ${memory.volatility.toLowerCase()}, but the selected requirement is ${requirement.toLowerCase()} storage. ${memory.volatility==='Volatile'?'It needs power to retain its state.':'It retains data without power.'}`;
+ if(key==='volatility'){const phrase=memory.volatility==='Volatile'?'it needs power to retain its state':memory.volatility==='Non-volatile'?'it retains data without power':'its retention behavior depends on implementation';if(match)return `${memory.name} is ${memory.volatility.toLowerCase()}; ${phrase}.`;if(memory.volatility==='Volatile'||memory.volatility==='Non-volatile')return `${memory.name} is ${memory.volatility.toLowerCase()}, but the selected requirement is ${requirement.toLowerCase()} storage; ${phrase}.`;return `${memory.name} has implementation-dependent volatility, so it cannot be confirmed against the ${requirement.toLowerCase()} retention requirement.`;}
  if(key==='access')return match?`${memory.name} uses ${memory.accessMethod.type.toLowerCase()} access. ${memory.accessMethod.explanation}`:`The requirement is ${requirement.toLowerCase()} access; ${memory.name} uses ${memory.accessMethod.type.toLowerCase()} access. ${memory.accessMethod.explanation}`;
  if(key==='frequentWrites'){
-  if(match)return `${memory.name} supports repeated writes. ${memory.readWrite.erase} Endurance: ${memory.endurance.display}.`;
+  if(match)return `${memory.name} supports repeated writes. ${memory.readWrite.erase} Endurance: ${memory.endurance.display}. Check the workload and device rating before assuming it suits continuous high-write use.`;
   if(memory.name==='PROM')return 'PROM is one-time programmable; a programmed value cannot be erased for another write.';
   if(memory.name==='EPROM')return 'EPROM needs a whole-chip ultraviolet erase, usually out of circuit, so repeated updates are impractical.';
-  if(['NAND Flash','NOR Flash'].includes(memory.name))return `${memory.name} can be rewritten, but requires erase/program cycles and has finite endurance: ${memory.endurance.display}. This lab excludes it for the frequent-write rule.`;
   return `${memory.name} does not meet the lab write rule. ${memory.readWrite.erase} Endurance: ${memory.endurance.display}.`;
  }
  if(key==='highDensity')return match?`${memory.name} is classified as high density: ${memory.density.display}.`:memory.density.category?`${memory.name} is classified as ${memory.density.category.toLowerCase()} density (${memory.density.display}), below the selected high-density requirement.`:`${memory.name} has no comparable density classification, so it cannot be confirmed against the selected requirement.`;
@@ -50,7 +49,7 @@ export function recommend(data,requirements={}){
  const criteria=[];
  if(requirements.volatility)criteria.push(['volatility','Data retention',m=>m.volatility===requirements.volatility,requirements.volatility]);
  if(requirements.access)criteria.push(['access','Access method',m=>m.accessMethod.type===requirements.access,requirements.access]);
- if(requirements.frequentWrites)criteria.push(['frequentWrites','Frequent rewriting',m=>m.readWrite.write===true&&!['EPROM','PROM'].includes(m.name)&&!['NAND Flash','NOR Flash'].includes(m.name),true]);
+ if(requirements.frequentWrites)criteria.push(['frequentWrites','Convenient repeated updates',m=>m.readWrite.write===true&&!['EPROM','PROM'].includes(m.name),true]);
  if(requirements.highDensity)criteria.push(['highDensity','High density',m=>m.density.category==='High',true]);
  if(requirements.fastRandomRead)criteria.push(['fastRandomRead','Fast random reads (under 1 us)',m=>m.accessMethod.type==='Random'&&m.accessTime.value!=null&&m.accessTime.value<1000,true]);
  if(requirements.rewriting)criteria.push(['rewriting','Must be rewritable',m=>m.readWrite.write===true,true]);

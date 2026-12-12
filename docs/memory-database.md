@@ -12,7 +12,7 @@
 - `sources`: legacy `[title,url]` pairs remain supported for the original records; additions use `{title, organization, url, publicationDate, accessed, claims}`.
 - `accessTime`, `density`, `costPerBit`, `endurance`, `retention` and `energyConsumption`: use null for unavailable numeric values and display/explanation text for context.
 
-Parent relationships distinguish type from subtype. `DDR` descends from SDRAM, later DDR generations descend from DDR; NAND forms descend from NAND; STT-MRAM descends from MRAM. Architecture concepts and devices do not pretend to have independent cell measurements. Optical entries are media, not drives.
+Parent relationships distinguish type from subtype. `DDR` descends from SDRAM, later DDR generations descend from DDR; NAND forms descend from NAND; STT-MRAM descends from MRAM. Architecture concepts and devices do not pretend to have independent cell measurements. Optical entries are media, not drives. Format records distinguish pressed, dye-recordable and phase-change rewritable layers and include qualified nominal capacities; actual user capacity and supported layer count depend on format and drive.
 
 ## Count convention
 
