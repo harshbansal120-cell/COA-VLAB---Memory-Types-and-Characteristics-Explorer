@@ -35,7 +35,7 @@ Timeline entries deliberately label the event type (deployment, commercial intro
 
 ## Verification
 
-`npm test` executes 14 automated checks covering the 11 preserved records, unique IDs, source presence, parent integrity, entity classification/counts, filters, alias and parent search, maturity filtering, null-safe sorting, unit conversion, comparison warnings and recommendation logic. `node --check` was run on the application, logic and dataset modules. There is no automated browser test in this project, so browser console and responsive interaction checks remain a manual verification item.
+`npm test` executes 15 automated checks covering the 11 preserved records, unique IDs, source presence, parent integrity, entity classification/counts, filters, alias and parent search, maturity filtering, null-safe sorting, unit conversion, comparison warnings and recommendation logic. `node --check` was run on the application, logic and dataset modules. There is no automated browser test in this project, so browser console and responsive interaction checks remain a manual verification item.
 
 ## Limitations
 
