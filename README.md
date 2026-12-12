@@ -63,7 +63,9 @@ The selection lab uses transparent, equal-weight rule checks. It is a learning a
 ## Project structure
 
 ```text
-assets/vlabs-color-small-moe.jpg  credited Virtual Labs logo
+assets/vlabs-color-small-moe.jpg  credited source logo
+assets/vlabs-color-small-moe.png  transparent logo for light mode
+assets/vlabs-color-small-moe-dark.png  transparent logo variant for dark mode
 index.html                          portal and experiment shell
 src/data.js                         central 11-type memory dataset
 src/logic.js                        filters, sorting, scoring and selection rules
