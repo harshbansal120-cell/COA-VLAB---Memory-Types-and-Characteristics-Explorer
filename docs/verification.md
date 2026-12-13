@@ -2,7 +2,7 @@
 
 Run `npm test` from the repository root. The dependency-free suite currently reports **19/19 checks passed**. It covers:
 
-- Preservation and source presence for the original 11 assignment records.
+- Preservation and source presence for the 11 foundational memory types.
 - Unique IDs, allowed record classifications and total entity-class counts.
 - Parent integrity, no self-parent loops, and required NAND, STT-MRAM and DDR relationships.
 - DRAM-family volatility/refresh, ROM and NAND retention, historical random/sequential access, optical recording distinctions, and abstract architecture measurement scope.

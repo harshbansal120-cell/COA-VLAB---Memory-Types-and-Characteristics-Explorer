@@ -2,11 +2,11 @@
 
 **EEM713 Computer Architecture | Problem Statement 11**
 
-A static Virtual Labs-style learning application that preserves the original 11 required records and extends them into a sourced, structured catalog of technologies, variants, architecture concepts, devices and optical media.
+A static Virtual Labs-style learning application that marks 11 foundational memory types from the original assignment and extends them into a sourced, structured catalog of technologies, variants, architecture concepts, devices and optical media.
 
 ## Catalog
 
-- 11 original compulsory entries remain identified by `isCoreAssignment: true`.
+- 11 foundational memory types from the original assignment are identified by `isCoreAssignment: true`.
 - 7 added physical technologies: five emerging memory mechanisms and two historical magnetic memories. STT-MRAM is counted as one of the variants.
 - 18 variants and subtypes: DRAM/DDR families, programmable-memory subtypes, and NAND arrangements/cell types.
 - 14 architecture concepts, including registers, cache levels, virtual memory and storage hierarchy.

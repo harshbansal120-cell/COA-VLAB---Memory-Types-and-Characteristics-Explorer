@@ -4,7 +4,7 @@
 
 ## Scope and retained assignment
 
-This work extends the existing Virtual Lab. It retains SRAM, DRAM, SDRAM, ROM, PROM, EPROM, EEPROM, NOR Flash, NAND Flash, Magnetic Disk and Magnetic Tape as the 11 compulsory records, marked `isCoreAssignment: true`. The extended module distinguishes physical technologies, variants, architecture concepts, storage devices and optical media.
+This work extends the existing Virtual Lab. It retains SRAM, DRAM, SDRAM, ROM, PROM, EPROM, EEPROM, NOR Flash, NAND Flash, Magnetic Disk and Magnetic Tape as the 11 foundational memory types, marked `isCoreAssignment: true`. The extended module distinguishes physical technologies, variants, architecture concepts, storage devices and optical media.
 
 ## Taxonomy and totals
 
@@ -12,7 +12,7 @@ The single `src/data.js` catalog contains 65 records:
 
 | Class | Count | Examples |
 |---|---:|---|
-| Original compulsory entries | 11 | SRAM, DRAM, EEPROM, Magnetic Tape |
+| Foundational memory types | 11 | SRAM, DRAM, EEPROM, Magnetic Tape |
 | Added unique physical technologies | 7 | MRAM, FeRAM, PCM, ReRAM, CBRAM, core and bubble memory |
 | Variants/subtypes | 18 | DDR generations, LPDDR/GDDR/HBM, MROM/OTP/Flash EEPROM, NAND forms |
 | Architecture concepts | 14 | Register File, L1/L2/L3, Virtual Memory, Cache/Storage Hierarchy |
@@ -27,7 +27,7 @@ The Explorer includes reviewed, English-labelled local images for 28 of the 53 c
 
 The existing vanilla HTML/CSS/JavaScript application is retained. `src/data.js` is the central source for records and timeline milestones. Each record has a unique ID and classification; children point to a parent. Existing core fields remain available. Extended records add maturity, aliases, relationship metadata and object-form source records with organizations, claim notes and access dates. Unavailable scalars remain null and have explanatory display text.
 
-The Explorer now filters by entity kind, category, maturity, volatility and access method, and searches aliases, parent names, mechanisms and applications. Profiles show entity class, parent, maturity, technical notes and cited references. Comparison has 17 starting presets and a selectable basis; compatibility messages identify when entity classes or measurements differ or cannot be ranked. Visual Analytics summarizes the compulsory records separately from extended entity counts, then offers a sourced milestone timeline and clickable qualitative hierarchy. Theory has expanded lessons and six optional practice sets; the required pre/post tests remain five questions each. Existing navigation, selection lab and procedure are retained.
+The Explorer now filters by entity kind, category, maturity, volatility and access method, and searches aliases, parent names, mechanisms and applications. Profiles show entity class, parent, maturity, technical notes and cited references. Comparison has 17 starting presets and a selectable basis; compatibility messages identify when entity classes or measurements differ or cannot be ranked. Visual Analytics summarizes foundational records separately from extended entity counts, then offers a sourced milestone timeline and clickable qualitative hierarchy. Theory has expanded lessons and six optional practice sets; the required pre/post tests remain five questions each. Existing navigation, selection lab and procedure are retained.
 
 ## Technical accuracy and sourcing
 

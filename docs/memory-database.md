@@ -3,7 +3,7 @@
 `src/data.js` exports `memories` (the central catalog) and `memoryTimeline`. It retains established fields used by existing modules and adds:
 
 - `id`: stable unique identifier.
-- `isCoreAssignment`: true only for the 11 original assignment records.
+- `isCoreAssignment`: true for the 11 foundational records from the original assignment.
 - `entityKind`: `physical-technology`, `memory-variant`, `architecture-concept`, `storage-device`, or `optical-media`.
 - `parentId`: optional parent record; null for roots.
 - `aliases`: search terms and expanded abbreviations.
@@ -16,7 +16,7 @@ Parent relationships distinguish type from subtype. `DDR` descends from SDRAM, l
 
 ## Count convention
 
-The base eleven are counted separately. There are seven additional physical technologies: five emerging mechanisms (MRAM, FeRAM, PCM, ReRAM, CBRAM) and two historical memories. STT-MRAM is classified as a subtype. There are 18 variant/subtype records, 14 architecture concepts, 6 storage devices and 9 optical media records.
+The 11 foundational records are counted separately. There are seven additional physical technologies: five emerging mechanisms (MRAM, FeRAM, PCM, ReRAM, CBRAM) and two historical memories. STT-MRAM is classified as a subtype. There are 18 variant/subtype records, 14 architecture concepts, 6 storage devices and 9 optical media records.
 
 ## Limitations
 
