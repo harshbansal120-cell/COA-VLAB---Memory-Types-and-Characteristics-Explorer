@@ -1,11 +1,22 @@
 {
   "catalogueEntriesAttempted": 53,
-  "imagesDownloaded": 18,
-  "missingOrFailed": 35,
+  "imagesDownloaded": 31,
+  "missingOrFailed": 22,
+  "outputDirectory": "assets/memory-images",
+  "attributionFile": "docs/image-attribution.csv",
+  "retryPass": {
+    "rateLimitedIdsAttempted": 27,
+    "delaySeconds": 5,
+    "recoveredBeforeVisualReview": 18,
+    "remainingFromRetryPass": 9
+  },
   "visuallyRejected": [
     "sram",
-    "eeprom"
-  ],
-  "outputDirectory": "assets/memory-images",
-  "attributionFile": "docs/image-attribution.csv"
+    "eeprom",
+    "flash-eeprom",
+    "dvd-rom",
+    "dvd-rw",
+    "bd-rom",
+    "emmc"
+  ]
 }

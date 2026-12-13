@@ -99,6 +99,51 @@
       "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
       "credit": "Own work designed and rendered with Blender https://sketchfab.com/3d-models/computer-cooler-pc-fan-50adf2b7b06f42588825ab7f31f7ca87#download"
     },
+    "otp-rom": {
+      "name": "OTP ROM",
+      "src": "assets/memory-images/semiconductor_memory/otp-rom.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Dr._Neuhaus%2C_Smarty_28.8_TI_-_Atmel_AT27C010-9401.jpg",
+      "creator": "Raimond Spekking",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "slc-nand": {
+      "name": "SLC NAND",
+      "src": "assets/memory-images/semiconductor_memory/slc-nand.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:SLC_vs_MLC_vs_TLC_vs_QLC_NAND_Flash_Memory_Comparison.png",
+      "creator": "Yashtiwari663",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Own work"
+    },
+    "mlc-nand": {
+      "name": "MLC NAND",
+      "src": "assets/memory-images/semiconductor_memory/mlc-nand.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:SLC_vs_MLC_vs_TLC_vs_QLC_NAND_Flash_Memory_Comparison.png",
+      "creator": "Yashtiwari663",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Own work"
+    },
+    "tlc-nand": {
+      "name": "TLC NAND",
+      "src": "assets/memory-images/semiconductor_memory/tlc-nand.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:SLC_vs_MLC_vs_TLC_vs_QLC_NAND_Flash_Memory_Comparison.png",
+      "creator": "Yashtiwari663",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Own work"
+    },
+    "qlc-nand": {
+      "name": "QLC NAND",
+      "src": "assets/memory-images/semiconductor_memory/qlc-nand.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:SLC_vs_MLC_vs_TLC_vs_QLC_NAND_Flash_Memory_Comparison.png",
+      "creator": "Yashtiwari663",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Own work"
+    },
     "reram": {
       "name": "ReRAM / RRAM",
       "src": "assets/memory-images/emerging_memory/reram.jpg",
@@ -107,6 +152,60 @@
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
       "credit": "described by Power Point2007"
+    },
+    "l1-cache": {
+      "name": "L1 Cache",
+      "src": "assets/memory-images/memory_architectures_systems/l1-cache.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
+      "creator": "Oğuz Ergin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
+    },
+    "l2-cache": {
+      "name": "L2 Cache",
+      "src": "assets/memory-images/memory_architectures_systems/l2-cache.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
+      "creator": "Oğuz Ergin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
+    },
+    "l3-cache": {
+      "name": "L3 Cache",
+      "src": "assets/memory-images/memory_architectures_systems/l3-cache.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
+      "creator": "Oğuz Ergin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
+    },
+    "l1-instruction-cache": {
+      "name": "L1 Instruction Cache",
+      "src": "assets/memory-images/memory_architectures_systems/l1-instruction-cache.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
+      "creator": "Oğuz Ergin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
+    },
+    "l1-data-cache": {
+      "name": "L1 Data Cache",
+      "src": "assets/memory-images/memory_architectures_systems/l1-data-cache.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
+      "creator": "Oğuz Ergin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
+    },
+    "virtual-memory": {
+      "name": "Virtual Memory",
+      "src": "assets/memory-images/memory_architectures_systems/virtual-memory.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Virtual_to_physical_address_translation_tr.svg",
+      "creator": "Oğuz Ergin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
     },
     "sd-card": {
       "name": "SD Card",
@@ -124,15 +223,6 @@
       "creator": "P ev",
       "license": "CC BY-SA 3.0",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
-      "credit": "Own work"
-    },
-    "emmc": {
-      "name": "eMMC",
-      "src": "assets/memory-images/storage_devices/emmc.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_battery.png",
-      "creator": "PantheraLeo1359531",
-      "license": "CC BY 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
       "credit": "Own work"
     },
     "cd-rom": {
@@ -161,6 +251,33 @@
       "license": "CC BY-SA 2.5",
       "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
       "credit": "Transferred from en.wikipedia to Commons."
+    },
+    "dvd-r": {
+      "name": "DVD-R",
+      "src": "assets/memory-images/optical_storage/dvd-r.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Blank_Recordable_DVD-R_Discs_underside_shallow_focus.JPG",
+      "creator": "Disk Depot Ltd.",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "bd-r": {
+      "name": "Blu-ray Recordable (BD-R)",
+      "src": "assets/memory-images/optical_storage/bd-r.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Sony_Blu-ray_Disc%2C_Bengaluru_(2026).jpg",
+      "creator": "Gpkp",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "bd-re": {
+      "name": "Blu-ray Rewritable (BD-RE)",
+      "src": "assets/memory-images/optical_storage/bd-re.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Blu-ray_disc_(BD-RE).JPG",
+      "creator": "159753",
+      "license": "Public domain",
+      "licenseURL": "",
+      "credit": "Own work"
     }
   }
 }

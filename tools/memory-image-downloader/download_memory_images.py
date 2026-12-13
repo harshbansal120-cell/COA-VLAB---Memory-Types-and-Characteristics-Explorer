@@ -35,6 +35,13 @@ API = "https://commons.wikimedia.org/w/api.php"
 USER_AGENT = "MemoryTypesCharacteristicsExplorerImagePack/1.0 (educational project; contact: project maintainer) Python-urllib"
 # These first automatic hits were reviewed and found misleading; require manual selection instead.
 MANUAL_REVIEW_IDS = {"sram", "eeprom"}
+REJECTED_FILE_TITLE_PARTS = (
+    "dp3000-g3-v2-l-1080-",  # programmer machine selected for Flash EEPROM
+    "dvd_pleer.png",  # DVD player selected for the DVD-ROM medium
+    "asus_24x_dvd-rw",  # optical drive selected for the DVD-RW medium
+    "the_being_from_earth",  # movie case selected for BD-ROM
+    "nintendo_switch_battery",  # battery selected for eMMC
+)
 ALLOWED_LICENSE_HINTS = (
     "creative commons attribution", "cc by", "creative commons cc0", "cc0",
     "public domain", 
@@ -106,6 +113,8 @@ def choose_candidate(pages: list[dict[str, Any]], query: str) -> dict[str, Any] 
         if width and height and min(width, height) < 180:
             continue
         title = page.get("title", "")
+        if any(part in title.lower() for part in REJECTED_FILE_TITLE_PARTS):
+            continue
         description = get_meta(ext, "ImageDescription")
         searchable = (title + " " + description).lower()
         tokens = [t.lower() for t in re.findall(r"[a-zA-Z0-9]+", query) if len(t) > 2 and t.lower() not in {"the", "and", "for", "with", "from", "memory", "diagram", "chip", "cell", "device"}]
@@ -156,10 +165,18 @@ def download(url: str, target: Path) -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description="Download Commons images for the Memory Explorer catalogue.")
     parser.add_argument("--limit", type=int, default=0, help="Process only the first N entries (useful for a test run).")
-    parser.add_argument("--delay", type=float, default=1.0, help="Seconds between Commons searches (default: 1.0).")
+    parser.add_argument("--delay", type=float, default=5.0, help="Seconds between Commons searches (default: 5.0).")
+    parser.add_argument("--ids", help="Comma-separated catalogue IDs to retry; existing results for other IDs are preserved.")
     args = parser.parse_args()
 
     entries = json.loads(MANIFEST.read_text(encoding="utf-8"))
+    if args.ids:
+        requested = {item.strip() for item in args.ids.split(",") if item.strip()}
+        known = {entry["id"] for entry in entries}
+        unknown = requested - known
+        if unknown:
+            parser.error("Unknown catalogue IDs: " + ", ".join(sorted(unknown)))
+        entries = [entry for entry in entries if entry["id"] in requested]
     if args.limit > 0:
         entries = entries[:args.limit]
     OUT_DIR.mkdir(parents=True, exist_ok=True)
@@ -175,14 +192,22 @@ def main() -> int:
         used_query = ""
         errors = []
         for query in ([] if entry["id"] in MANUAL_REVIEW_IDS else [entry["query"], *entry.get("fallbackQueries", [])]):
-            try:
-                pages = search_commons(query)
-                candidate = choose_candidate(pages, query)
-                used_query = query
-                if candidate:
+            for attempt in range(3):
+                try:
+                    pages = search_commons(query)
+                    candidate = choose_candidate(pages, query)
+                    used_query = query
                     break
-            except Exception as exc:
-                errors.append(f"{query}: {exc}")
+                except Exception as exc:
+                    if "429" in str(exc) and attempt < 2:
+                        backoff = max(5.0, args.delay) * (2 ** attempt)
+                        print(f"  rate limited; retrying in {backoff:g}s", flush=True)
+                        time.sleep(backoff)
+                    else:
+                        errors.append(f"{query}: {exc}")
+                        break
+            if candidate:
+                break
             time.sleep(max(0.2, args.delay))
 
         row = {
@@ -218,12 +243,22 @@ def main() -> int:
                 })
                 print(f"  downloaded: {target.relative_to(PROJECT_ROOT)} [{row['license']}]")
             except Exception as exc:
+                if target.exists():
+                    target.unlink()
                 row["notes"] = f"Download failed: {exc}"
                 print(f"  download failed: {exc}")
         else:
-            row["notes"] = "No suitable freely licensed image found automatically. See MANUAL_REVIEW.md. " + " | ".join(errors)
+            row["notes"] = ("No suitable freely licensed image found automatically. See docs/image-manual-review.md. " + " | ".join(errors)).rstrip()
             print("  no suitable licensed result; marked for manual review")
         rows.append(row)
+
+    if args.ids and ATTRIBUTION_CSV.exists():
+        with ATTRIBUTION_CSV.open(newline="", encoding="utf-8-sig") as f:
+            previous = {row["id"]: row for row in csv.DictReader(f)}
+        previous.update({row["id"]: row for row in rows})
+        all_entries = json.loads(MANIFEST.read_text(encoding="utf-8"))
+        rows = [previous[entry["id"]] for entry in all_entries if entry["id"] in previous]
+    successes = sum(row["status"] == "downloaded" for row in rows)
 
     with ATTRIBUTION_CSV.open("w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=list(rows[0].keys()) if rows else [])
@@ -237,7 +272,7 @@ def main() -> int:
         "Images were searched and downloaded from Wikimedia Commons. Check each file page before public use; the licence and attribution requirements are specific to each file.",
         ""
     ]
-    missing_lines = ["# Images requiring manual selection", "", "No suitable freely licensed Commons image was automatically selected for these entries:", ""]
+    missing_lines = ["# Images requiring manual selection", "", "Entries below were not assigned an image automatically. Rate-limited searches can be retried with `--ids` and a longer delay; otherwise select a relevant image and verify its licence manually.", ""]
     for row in rows:
         if row["status"] == "downloaded":
             attribution_lines += [
@@ -245,14 +280,20 @@ def main() -> int:
                 f"- Local file: `{row['localFile']}`",
                 f"- Source file page: {row['commonsFilePage']}",
                 f"- Creator: {row['creator'] or 'Not specified in machine-readable metadata'}",
-                f"- Licence: {row['license'] or 'Check source page'} {('(' + row['licenseURL'] + ')') if row['licenseURL'] else ''}",
+                f"- Licence: {row['license'] or 'Check source page'}" + (f" ({row['licenseURL']})" if row["licenseURL"] else ""),
                 f"- Credit: {row['credit'] or 'See source file page'}",
                 f"- Search query: {row['searchQueryUsed']}",
                 ""
             ]
         else:
             q = urllib.parse.quote(entry_query := next((e['query'] for e in entries if e['id'] == row['id']), row['name']))
-            missing_lines.append(f"- **{row['name']}** — [search Wikimedia Commons](https://commons.wikimedia.org/w/index.php?search={q}&title=Special:MediaSearch&type=image)")
+            if "429" in row.get("notes", ""):
+                reason = "Search or download was rate limited; retry before concluding no image is available."
+            elif row.get("id") in MANUAL_REVIEW_IDS:
+                reason = "Automatic result was rejected as unrelated or misleading."
+            else:
+                reason = "No accepted result; check relevance and reusable licence filters."
+            missing_lines.append(f"- **{row['name']}** ? {reason} [Search Commons](https://commons.wikimedia.org/w/index.php?search={q}&title=Special:MediaSearch&type=image)")
     ATTRIBUTION_MD.write_text("\n".join(attribution_lines), encoding="utf-8")
     MANUAL_REVIEW_MD.write_text("\n".join(missing_lines) + "\n", encoding="utf-8")
 
@@ -260,8 +301,8 @@ def main() -> int:
         "catalogueEntriesAttempted": len(rows),
         "imagesDownloaded": successes,
         "missingOrFailed": len(rows) - successes,
-        "outputDirectory": str(OUT_DIR),
-        "attributionFile": str(ATTRIBUTION_CSV),
+        "outputDirectory": str(OUT_DIR.relative_to(PROJECT_ROOT)).replace("\\", "/"),
+        "attributionFile": str(ATTRIBUTION_CSV.relative_to(PROJECT_ROOT)).replace("\\", "/"),
     }
     REPORT_PATH.write_text(json.dumps(report, indent=2), encoding="utf-8")
     image_manifest = {
@@ -288,7 +329,7 @@ def main() -> int:
     print(json.dumps(report, indent=2))
     print(f"ZIP created: {ZIP_PATH}")
     if successes != len(rows):
-        print("Some entries need manual review; see MANUAL_REVIEW.md. No unrelated image was substituted automatically.")
+        print("Some entries need manual review; see docs/image-manual-review.md. No unrelated image was substituted automatically.")
     return 0
 
 

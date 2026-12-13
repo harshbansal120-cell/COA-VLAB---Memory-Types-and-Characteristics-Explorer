@@ -1,6 +1,6 @@
 # Image attribution and licence record
 
-The images below were visually reviewed for relevance and downloaded from Wikimedia Commons. Check each source file page for the licence and attribution requirements before reuse.
+These locally served images passed a visual relevance review. Check each file page for its current licence and attribution requirements before reuse.
 
 ## DRAM
 - Local file: `assets/memory-images/semiconductor_memory/dram.png`
@@ -90,6 +90,46 @@ The images below were visually reviewed for relevance and downloaded from Wikime
 - Credit: Own work designed and rendered with Blender https://sketchfab.com/3d-models/computer-cooler-pc-fan-50adf2b7b06f42588825ab7f31f7ca87#download
 - Search query: high bandwidth memory stacked DRAM chip
 
+## OTP ROM
+- Local file: `assets/memory-images/semiconductor_memory/otp-rom.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Dr._Neuhaus%2C_Smarty_28.8_TI_-_Atmel_AT27C010-9401.jpg
+- Creator: Raimond Spekking
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: OTP programmable memory integrated circuit
+
+## SLC NAND
+- Local file: `assets/memory-images/semiconductor_memory/slc-nand.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:SLC_vs_MLC_vs_TLC_vs_QLC_NAND_Flash_Memory_Comparison.png
+- Creator: Yashtiwari663
+- Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- Credit: Own work
+- Search query: SLC MLC TLC QLC NAND cell comparison
+
+## MLC NAND
+- Local file: `assets/memory-images/semiconductor_memory/mlc-nand.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:SLC_vs_MLC_vs_TLC_vs_QLC_NAND_Flash_Memory_Comparison.png
+- Creator: Yashtiwari663
+- Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- Credit: Own work
+- Search query: SLC MLC TLC QLC NAND cell comparison
+
+## TLC NAND
+- Local file: `assets/memory-images/semiconductor_memory/tlc-nand.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:SLC_vs_MLC_vs_TLC_vs_QLC_NAND_Flash_Memory_Comparison.png
+- Creator: Yashtiwari663
+- Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- Credit: Own work
+- Search query: SLC MLC TLC QLC NAND cell comparison
+
+## QLC NAND
+- Local file: `assets/memory-images/semiconductor_memory/qlc-nand.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:SLC_vs_MLC_vs_TLC_vs_QLC_NAND_Flash_Memory_Comparison.png
+- Creator: Yashtiwari663
+- Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- Credit: Own work
+- Search query: SLC MLC TLC QLC NAND cell comparison
+
 ## ReRAM / RRAM
 - Local file: `assets/memory-images/emerging_memory/reram.jpg`
 - Source file page: https://commons.wikimedia.org/wiki/File:ReRAM_structure.jpg
@@ -97,6 +137,54 @@ The images below were visually reviewed for relevance and downloaded from Wikime
 - Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
 - Credit: described by Power Point2007
 - Search query: ReRAM resistive random access memory cell diagram
+
+## L1 Cache
+- Local file: `assets/memory-images/memory_architectures_systems/l1-cache.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
+- Creator: Oğuz Ergin
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
+- Search query: L1 cache CPU processor diagram
+
+## L2 Cache
+- Local file: `assets/memory-images/memory_architectures_systems/l2-cache.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
+- Creator: Oğuz Ergin
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
+- Search query: L2 cache CPU processor diagram
+
+## L3 Cache
+- Local file: `assets/memory-images/memory_architectures_systems/l3-cache.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
+- Creator: Oğuz Ergin
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
+- Search query: L3 cache processor shared cache diagram
+
+## L1 Instruction Cache
+- Local file: `assets/memory-images/memory_architectures_systems/l1-instruction-cache.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
+- Creator: Oğuz Ergin
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
+- Search query: L1 instruction cache processor diagram
+
+## L1 Data Cache
+- Local file: `assets/memory-images/memory_architectures_systems/l1-data-cache.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
+- Creator: Oğuz Ergin
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
+- Search query: L1 data cache processor diagram
+
+## Virtual Memory
+- Local file: `assets/memory-images/memory_architectures_systems/virtual-memory.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Virtual_to_physical_address_translation_tr.svg
+- Creator: Oğuz Ergin
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: virtual memory paging virtual to physical address translation diagram
 
 ## SD Card
 - Local file: `assets/memory-images/storage_devices/sd-card.jpg`
@@ -114,19 +202,11 @@ The images below were visually reviewed for relevance and downloaded from Wikime
 - Credit: Own work
 - Search query: microSD memory card
 
-## eMMC
-- Local file: `assets/memory-images/storage_devices/emmc.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:Nintendo_Switch_battery.png
-- Creator: PantheraLeo1359531
-- Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
-- Credit: Own work
-- Search query: eMMC storage chip
-
 ## CD-ROM
 - Local file: `assets/memory-images/optical_storage/cd-rom.png`
 - Source file page: https://commons.wikimedia.org/wiki/File:Compact_Disc.png
 - Creator: liamz2r
-- Licence: Public domain 
+- Licence: Public domain
 - Credit: Own work
 - Search query: CD ROM compact disc optical media
 
@@ -145,3 +225,27 @@ The images below were visually reviewed for relevance and downloaded from Wikime
 - Licence: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
 - Credit: Transferred from en.wikipedia to Commons.
 - Search query: CD-RW rewritable compact disc
+
+## DVD-R
+- Local file: `assets/memory-images/optical_storage/dvd-r.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Blank_Recordable_DVD-R_Discs_underside_shallow_focus.JPG
+- Creator: Disk Depot Ltd.
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: DVD-R recordable disc
+
+## Blu-ray Recordable (BD-R)
+- Local file: `assets/memory-images/optical_storage/bd-r.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Sony_Blu-ray_Disc%2C_Bengaluru_(2026).jpg
+- Creator: Gpkp
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: BD-R recordable Blu-ray disc
+
+## Blu-ray Rewritable (BD-RE)
+- Local file: `assets/memory-images/optical_storage/bd-re.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Blu-ray_disc_(BD-RE).JPG
+- Creator: 159753
+- Licence: Public domain
+- Credit: Own work
+- Search query: BD-RE rewritable Blu-ray disc
