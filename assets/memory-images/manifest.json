@@ -2,7 +2,7 @@
   "images": {
     "dram": {
       "name": "DRAM",
-      "src": "assets/memory-images/semiconductor_memory/dram.svg",
+      "src": "assets/memory-images/semiconductor_memory/dram.png",
       "commonsFilePage": "https://commons.wikimedia.org/wiki/File:DRAM_hucresinde_yuk_sizintisi_tr.svg",
       "creator": "Oğuz Ergin",
       "license": "CC BY-SA 4.0",
@@ -83,7 +83,7 @@
     },
     "gddr": {
       "name": "GDDR",
-      "src": "assets/memory-images/semiconductor_memory/gddr.svg",
+      "src": "assets/memory-images/semiconductor_memory/gddr.png",
       "commonsFilePage": "https://commons.wikimedia.org/wiki/File:GDDR6_bellek_yolu_ve_bant_genisligi_tr.svg",
       "creator": "Oğuz Ergin",
       "license": "CC BY-SA 4.0",

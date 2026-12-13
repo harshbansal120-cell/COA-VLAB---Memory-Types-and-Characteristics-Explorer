@@ -3,7 +3,7 @@
 The images below were visually reviewed for relevance and downloaded from Wikimedia Commons. Check each source file page for the licence and attribution requirements before reuse.
 
 ## DRAM
-- Local file: `assets/memory-images/semiconductor_memory/dram.svg`
+- Local file: `assets/memory-images/semiconductor_memory/dram.png`
 - Source file page: https://commons.wikimedia.org/wiki/File:DRAM_hucresinde_yuk_sizintisi_tr.svg
 - Creator: Oğuz Ergin
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
@@ -75,7 +75,7 @@ The images below were visually reviewed for relevance and downloaded from Wikime
 - Search query: DDR5 SDRAM DIMM memory module
 
 ## GDDR
-- Local file: `assets/memory-images/semiconductor_memory/gddr.svg`
+- Local file: `assets/memory-images/semiconductor_memory/gddr.png`
 - Source file page: https://commons.wikimedia.org/wiki/File:GDDR6_bellek_yolu_ve_bant_genisligi_tr.svg
 - Creator: Oğuz Ergin
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)

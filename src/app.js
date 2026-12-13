@@ -134,6 +134,7 @@ $('#theme').addEventListener('click',()=>{document.body.classList.toggle('dark')
 $('#continue').addEventListener('click',()=>{if(['introduction','objectives','experimentList','audience','alignment','portalFeedback'].includes(current)){current='overview';openMenu()}else{const h=JSON.parse(localStorage.getItem('vlabResults')||'[]');current=h.length?'procedure':'pretest'}render();window.scrollTo(0,0)});
 render();
 loadMemoryImageCatalog();
+document.addEventListener('error',event=>{const image=event.target;if(image instanceof HTMLImageElement&&image.matches('.memory-image-thumb img,.memory-image-detail img')){const frame=image.closest('.memory-image-thumb,.memory-image-detail');if(frame)frame.hidden=true}},true);
 
 
 

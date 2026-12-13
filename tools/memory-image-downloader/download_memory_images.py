@@ -124,6 +124,12 @@ def choose_candidate(pages: list[dict[str, Any]], query: str) -> dict[str, Any] 
 
 
 def safe_extension(mime: str, url: str) -> str:
+    # Wikimedia thumbnails can be PNG even when the original file is SVG.
+    # Prefer the actual URL suffix (for example ``.svg.png`` -> ``.png``)
+    # over the original file's MIME type.
+    suffix = Path(urllib.parse.urlparse(url).path).suffix.lower()
+    if suffix in {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"}:
+        return suffix
     m = (mime or "").lower()
     if "jpeg" in m or "jpg" in m:
         return ".jpg"
@@ -135,8 +141,7 @@ def safe_extension(mime: str, url: str) -> str:
         return ".gif"
     if "svg" in m:
         return ".svg"
-    suffix = Path(urllib.parse.urlparse(url).path).suffix.lower()
-    return suffix if suffix in {".jpg", ".jpeg", ".png", ".webp", ".gif", ".svg"} else ".jpg"
+    return ".jpg"
 
 
 def download(url: str, target: Path) -> None:
