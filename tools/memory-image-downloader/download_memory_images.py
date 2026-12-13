@@ -46,6 +46,11 @@ REJECTED_FILE_TITLE_PARTS = (
     "asus_24x_dvd_rw",  # optical drive selected for the DVD-RW medium
     "the_being_from_earth",  # movie case selected for BD-ROM
     "nintendo_switch_battery",  # battery selected for eMMC
+    "dram_hucresinde_yuk_sizintisi_tr",  # Turkish DRAM labels
+    "gddr6_bellek_yolu_ve_bant_genisligi_tr",  # Turkish GDDR labels
+    "cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr",  # Turkish cache labels
+    "virtual_to_physical_address_translation_tr",  # Turkish virtual-memory labels
+    "reram_structure",  # Japanese ReRAM labels
 )
 ALLOWED_LICENSE_HINTS = (
     "creative commons attribution", "cc by", "creative commons cc0", "cc0",

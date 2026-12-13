@@ -9,15 +9,6 @@
       "licenseURL": "https://creativecommons.org/licenses/by/3.0",
       "credit": "http://zeptobars.ru/en/read/open-microchip-asic-what-inside-II-msp430-pic-z80"
     },
-    "dram": {
-      "name": "DRAM",
-      "src": "assets/memory-images/semiconductor_memory/dram.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:DRAM_hucresinde_yuk_sizintisi_tr.svg",
-      "creator": "Oğuz Ergin",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "credit": "Own work . Based on: U. Drepper, What Every Programmer Should Know About Memory , 2007, section 2.1.2. J. A. Halderman et al., \"Lest We Remember: Cold Boot Attacks on Encryption Keys\", USENIX Security 2008, p. 49 (ground states). Generator: Python script writing SVG directly, font DejaVu Sans."
-    },
     "sdram": {
       "name": "SDRAM",
       "src": "assets/memory-images/semiconductor_memory/sdram.jpg",
@@ -99,15 +90,6 @@
       "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "credit": "Own work"
     },
-    "gddr": {
-      "name": "GDDR",
-      "src": "assets/memory-images/semiconductor_memory/gddr.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:GDDR6_bellek_yolu_ve_bant_genisligi_tr.svg",
-      "creator": "Oğuz Ergin",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "credit": "Own work . Example from: W. Spirkl (Micron), \"GDDR Memory Enabling AI and High Performance Compute\", GTC 2019, slides 11-12."
-    },
     "hbm": {
       "name": "HBM",
       "src": "assets/memory-images/semiconductor_memory/hbm.webp",
@@ -169,69 +151,6 @@
       "creator": "Yashtiwari663",
       "license": "CC0",
       "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "credit": "Own work"
-    },
-    "reram": {
-      "name": "ReRAM / RRAM",
-      "src": "assets/memory-images/emerging_memory/reram.jpg",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:ReRAM_structure.jpg",
-      "creator": "Okapia2",
-      "license": "CC BY-SA 3.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
-      "credit": "described by Power Point2007"
-    },
-    "l1-cache": {
-      "name": "L1 Cache",
-      "src": "assets/memory-images/memory_architectures_systems/l1-cache.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
-      "creator": "Oğuz Ergin",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
-    },
-    "l2-cache": {
-      "name": "L2 Cache",
-      "src": "assets/memory-images/memory_architectures_systems/l2-cache.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
-      "creator": "Oğuz Ergin",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
-    },
-    "l3-cache": {
-      "name": "L3 Cache",
-      "src": "assets/memory-images/memory_architectures_systems/l3-cache.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
-      "creator": "Oğuz Ergin",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
-    },
-    "l1-instruction-cache": {
-      "name": "L1 Instruction Cache",
-      "src": "assets/memory-images/memory_architectures_systems/l1-instruction-cache.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
-      "creator": "Oğuz Ergin",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
-    },
-    "l1-data-cache": {
-      "name": "L1 Data Cache",
-      "src": "assets/memory-images/memory_architectures_systems/l1-data-cache.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg",
-      "creator": "Oğuz Ergin",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
-      "credit": "Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US"
-    },
-    "virtual-memory": {
-      "name": "Virtual Memory",
-      "src": "assets/memory-images/memory_architectures_systems/virtual-memory.png",
-      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Virtual_to_physical_address_translation_tr.svg",
-      "creator": "Oğuz Ergin",
-      "license": "CC BY-SA 4.0",
-      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
       "credit": "Own work"
     },
     "sd-card": {

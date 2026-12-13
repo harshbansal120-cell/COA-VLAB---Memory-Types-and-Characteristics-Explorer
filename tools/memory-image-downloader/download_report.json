@@ -1,7 +1,7 @@
 {
   "catalogueEntriesAttempted": 53,
-  "imagesDownloaded": 37,
-  "missingOrFailed": 16,
+  "imagesDownloaded": 28,
+  "missingOrFailed": 25,
   "outputDirectory": "assets/memory-images",
   "attributionFile": "docs/image-attribution.csv",
   "retryPasses": [
@@ -30,5 +30,16 @@
   ],
   "visuallyRejected": [
     "dvd-rw"
-  ]
+  ],
+  "removedNonEnglishText": {
+    "dram": "Turkish labels",
+    "gddr": "Turkish labels",
+    "reram": "Japanese labels",
+    "l1-cache": "Turkish labels",
+    "l2-cache": "Turkish labels",
+    "l3-cache": "Turkish labels",
+    "l1-instruction-cache": "Turkish labels",
+    "l1-data-cache": "Turkish labels",
+    "virtual-memory": "Turkish labels"
+  }
 }

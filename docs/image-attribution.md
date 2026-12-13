@@ -1,6 +1,6 @@
 # Image attribution and licence record
 
-These locally served images passed a visual relevance review. Check each file page for its current licence and attribution requirements before reuse.
+These locally served images passed visual review for relevance and English-language text. Check each file page for its current licence and attribution requirements before reuse.
 
 ## SRAM
 - Local file: `assets/memory-images/semiconductor_memory/sram.jpg`
@@ -9,14 +9,6 @@ These locally served images passed a visual relevance review. Check each file pa
 - Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
 - Credit: http://zeptobars.ru/en/read/open-microchip-asic-what-inside-II-msp430-pic-z80
 - Search query: static random access memory chip SRAM
-
-## DRAM
-- Local file: `assets/memory-images/semiconductor_memory/dram.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:DRAM_hucresinde_yuk_sizintisi_tr.svg
-- Creator: Oğuz Ergin
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- Credit: Own work . Based on: U. Drepper, What Every Programmer Should Know About Memory , 2007, section 2.1.2. J. A. Halderman et al., "Lest We Remember: Cold Boot Attacks on Encryption Keys", USENIX Security 2008, p. 49 (ground states). Generator: Python script writing SVG directly, font DejaVu Sans.
-- Search query: DRAM memory cell capacitor transistor diagram
 
 ## SDRAM
 - Local file: `assets/memory-images/semiconductor_memory/sdram.jpg`
@@ -90,14 +82,6 @@ These locally served images passed a visual relevance review. Check each file pa
 - Credit: Own work
 - Search query: DDR5 SDRAM DIMM memory module
 
-## GDDR
-- Local file: `assets/memory-images/semiconductor_memory/gddr.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:GDDR6_bellek_yolu_ve_bant_genisligi_tr.svg
-- Creator: Oğuz Ergin
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- Credit: Own work . Example from: W. Spirkl (Micron), "GDDR Memory Enabling AI and High Performance Compute", GTC 2019, slides 11-12.
-- Search query: graphics double data rate memory
-
 ## HBM
 - Local file: `assets/memory-images/semiconductor_memory/hbm.webp`
 - Source file page: https://commons.wikimedia.org/wiki/File:AI_Accelerator_card.webp
@@ -153,62 +137,6 @@ These locally served images passed a visual relevance review. Check each file pa
 - Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
 - Credit: Own work
 - Search query: SLC MLC TLC QLC NAND cell comparison
-
-## ReRAM / RRAM
-- Local file: `assets/memory-images/emerging_memory/reram.jpg`
-- Source file page: https://commons.wikimedia.org/wiki/File:ReRAM_structure.jpg
-- Creator: Okapia2
-- Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
-- Credit: described by Power Point2007
-- Search query: ReRAM resistive random access memory cell diagram
-
-## L1 Cache
-- Local file: `assets/memory-images/memory_architectures_systems/l1-cache.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
-- Creator: Oğuz Ergin
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
-- Search query: L1 cache CPU processor diagram
-
-## L2 Cache
-- Local file: `assets/memory-images/memory_architectures_systems/l2-cache.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
-- Creator: Oğuz Ergin
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
-- Search query: L2 cache CPU processor diagram
-
-## L3 Cache
-- Local file: `assets/memory-images/memory_architectures_systems/l3-cache.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
-- Creator: Oğuz Ergin
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
-- Search query: L3 cache processor shared cache diagram
-
-## L1 Instruction Cache
-- Local file: `assets/memory-images/memory_architectures_systems/l1-instruction-cache.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
-- Creator: Oğuz Ergin
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
-- Search query: L1 instruction cache processor diagram
-
-## L1 Data Cache
-- Local file: `assets/memory-images/memory_architectures_systems/l1-data-cache.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:Cok_cekirdekli_islemcide_onbellek_hiyerarsisi_tr.svg
-- Creator: Oğuz Ergin
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- Credit: Own work . Based on: Intel, Intel 64 and IA-32 Architectures Optimization Reference Manual, Volume 1 , document 248966-051US
-- Search query: L1 data cache processor diagram
-
-## Virtual Memory
-- Local file: `assets/memory-images/memory_architectures_systems/virtual-memory.png`
-- Source file page: https://commons.wikimedia.org/wiki/File:Virtual_to_physical_address_translation_tr.svg
-- Creator: Oğuz Ergin
-- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
-- Credit: Own work
-- Search query: virtual memory paging virtual to physical address translation diagram
 
 ## SD Card
 - Local file: `assets/memory-images/storage_devices/sd-card.jpg`
