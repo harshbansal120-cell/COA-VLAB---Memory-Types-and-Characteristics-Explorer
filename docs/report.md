@@ -21,6 +21,8 @@ The single `src/data.js` catalog contains 65 records:
 
 The count is by entity class; an architecture, memory variant or storage product is not counted as a new physical cell technology. Historical core and bubble memory are included among added physical technologies and labeled obsolete/historical.
 
+The Explorer includes reviewed, English-labelled local images for 28 of the 53 catalog IDs shared with the supplied image manifest. The other 25 entries are documented in the manual-review list.
+
 ## Implementation
 
 The existing vanilla HTML/CSS/JavaScript application is retained. `src/data.js` is the central source for records and timeline milestones. Each record has a unique ID and classification; children point to a parent. Existing core fields remain available. Extended records add maturity, aliases, relationship metadata and object-form source records with organizations, claim notes and access dates. Unavailable scalars remain null and have explanatory display text.
@@ -35,7 +37,7 @@ Timeline entries deliberately label the event type (deployment, commercial intro
 
 ## Verification
 
-`npm test` executes 18 automated checks covering the 11 preserved records, unique IDs, source presence, parent integrity, entity classification/counts, DRAM refresh and volatility, ROM/NAND behavior, historical access patterns, optical recording types and capacities, architecture measurement scope, filters, aliases, null-safe sorting, comparison warnings and recommendation logic. `node --check` was run on the application, logic and dataset modules. There is no automated browser test in this project, so browser console and responsive interaction checks remain a manual verification item.
+`npm test` executes 19 automated checks covering the 11 preserved records, unique IDs, source presence, parent integrity, entity classification/counts, DRAM refresh and volatility, ROM/NAND behavior, historical access patterns, optical recording types and capacities, architecture measurement scope, filters, aliases, null-safe sorting, comparison warnings and recommendation logic. `node --check` was run on the application, logic and dataset modules. There is no automated browser test in this project, so browser console and responsive interaction checks remain a manual verification item.
 
 ## Limitations
 

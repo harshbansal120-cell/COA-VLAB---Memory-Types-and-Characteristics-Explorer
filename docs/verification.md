@@ -1,6 +1,6 @@
 # Verification record
 
-Run `npm test` from the repository root. The dependency-free suite currently reports **18/18 checks passed**. It covers:
+Run `npm test` from the repository root. The dependency-free suite currently reports **19/19 checks passed**. It covers:
 
 - Preservation and source presence for the original 11 assignment records.
 - Unique IDs, allowed record classifications and total entity-class counts.
