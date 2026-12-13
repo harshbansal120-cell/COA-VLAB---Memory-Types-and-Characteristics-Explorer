@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 560" role="img" aria-labelledby="title desc">
+  <title id="title">DRAM bank and sub-array organization</title>
+  <desc id="desc">Diagram showing DRAM banks, row buffer, column decoder, memory sub-arrays, wordlines, bitlines and sense amplifiers.</desc>
+  <defs>
+    <pattern id="cells" width="13" height="13" patternUnits="userSpaceOnUse"><rect width="11" height="11" fill="#a4d34a" stroke="#477d28" stroke-width="1"/></pattern>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#287bb2"/></marker>
+    <style>
+      text{font-family:Arial,sans-serif;fill:#182631}.label{font-size:20px;font-weight:700}.small{font-size:16px}.line{stroke:#202c35;stroke-width:4}.guide{stroke:#4386bd;stroke-width:2;stroke-dasharray:4 5;fill:none;marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect width="1060" height="560" fill="#fff"/>
+  <text x="34" y="35" class="label">DRAM BANK</text>
+  <g transform="translate(40 58)">
+    <rect x="54" y="0" width="254" height="260" rx="3" fill="#e88b16" stroke="#4a3a1d" stroke-width="3"/>
+    <rect x="35" y="15" width="254" height="260" rx="3" fill="#f39a18" stroke="#4a3a1d" stroke-width="3"/>
+    <rect x="16" y="30" width="254" height="260" rx="3" fill="#ffab20" stroke="#4a3a1d" stroke-width="3"/>
+    <rect x="32" y="58" width="210" height="134" fill="url(#cells)" stroke="#26352c" stroke-width="3"/>
+    <rect x="171" y="93" width="61" height="54" fill="#d5d5d5" stroke="#555" stroke-width="2"/>
+    <rect x="29" y="203" width="218" height="37" fill="#b4b4b4" stroke="#333" stroke-width="3"/>
+    <text x="47" y="52" class="label">Bank 0</text>
+    <text x="63" y="229" class="label">Row Buffer</text>
+    <path d="M87 192v-27" class="guide"/>
+    <path d="M183 194v-27" class="guide"/>
+    <text x="12" y="320" class="label">Column Decoder</text>
+    <path d="M35 306h195l-22 38H57Z" fill="#9381bc" stroke="#362954" stroke-width="3"/>
+    <text x="62" y="332" class="small" font-weight="700">Column Decoder</text>
+    <path d="M95 4 75 51M240 5 210 51" class="guide"/>
+    <text x="70" y="-11" class="label">Sub-Arrays</text>
+  </g>
+  <text x="420" y="35" class="label">DRAM SUB-ARRAY</text>
+  <g transform="translate(406 65)">
+    <rect x="18" y="20" width="226" height="185" fill="url(#cells)" stroke="#324038" stroke-width="3"/>
+    <rect x="18" y="248" width="226" height="185" fill="url(#cells)" stroke="#324038" stroke-width="3"/>
+    <rect x="302" y="20" width="226" height="185" fill="url(#cells)" stroke="#324038" stroke-width="3"/>
+    <rect x="302" y="248" width="226" height="185" fill="url(#cells)" stroke="#324038" stroke-width="3"/>
+    <path d="M0 8v439M270 8v439M548 8v439" class="line"/>
+    <path d="M12 223h532M12 238h532" class="line"/>
+    <path d="M48 12v430M84 12v430M120 12v430M156 12v430M192 12v430M228 12v430M332 12v430M368 12v430M404 12v430M440 12v430M476 12v430M512 12v430" stroke="#334c64" stroke-width="2"/>
+    <path d="M12 62h532M12 105h532M12 149h532M12 291h532M12 335h532M12 378h532" stroke="#476035" stroke-width="2"/>
+    <rect x="250" y="120" width="46" height="82" rx="3" fill="#c8d7de" stroke="#233c4c" stroke-width="3"/>
+    <rect x="250" y="249" width="46" height="82" rx="3" fill="#c8d7de" stroke="#233c4c" stroke-width="3"/>
+    <text x="206" y="111" class="small" font-weight="700">Sense</text><text x="202" y="131" class="small" font-weight="700">Amplifiers</text>
+    <text x="151" y="-2" class="label">Local Wordlines</text>
+    <path d="M208 2 178 55M369 2 393 55" class="guide"/>
+    <text x="-4" y="474" class="label">Local Bitlines</text><path d="M81 455 84 395" class="guide"/>
+    <text x="247" y="474" class="label">CSL</text><path d="M270 451v-27" class="guide"/>
+    <text x="-4" y="-10" class="label">Sub-Arrays</text><path d="M63 -4 62 35M461 -4 460 35" class="guide"/>
+    <text x="573" y="69" class="label">Master</text><text x="573" y="92" class="label">Wordline</text><path d="M564 83 530 112" class="guide"/>
+    <text x="573" y="264" class="label">Local</text><text x="573" y="287" class="label">Datalines</text><path d="M565 275 506 265" class="guide"/>
+    <text x="573" y="347" class="label">Master</text><text x="573" y="370" class="label">Datalines</text><path d="M566 358 539 335" class="guide"/>
+  </g>
+  <text x="405" y="540" class="small">Rows are activated onto wordlines; sense amplifiers detect and restore cell charge.</text>
+</svg>

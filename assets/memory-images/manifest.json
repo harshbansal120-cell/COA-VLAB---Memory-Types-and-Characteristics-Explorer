@@ -251,6 +251,14 @@
       "license": "Public domain",
       "licenseURL": "",
       "credit": "Own work"
+    },
+    "dram": {
+      "name": "DRAM",
+      "src": "assets/memory-images/semiconductor_memory/dram-array-architecture.svg",
+      "sourceType": "User-provided schematic, redrawn as an accessible SVG",
+      "creator": "Virtual Labs project",
+      "license": "Created for this project from the user-provided reference image",
+      "credit": "User-provided DRAM bank and sub-array diagram"
     }
   }
 }

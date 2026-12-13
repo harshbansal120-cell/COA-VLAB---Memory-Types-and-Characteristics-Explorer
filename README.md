@@ -33,7 +33,7 @@ No build step or runtime framework is used. The app is static HTML, CSS and vani
 
 ## Catalogue images
 
-There are reviewed, locally served Wikimedia Commons images for 28 of the 53 catalogue IDs shared with the supplied image manifest. Entries without a relevant automatic result are listed in [manual review](docs/image-manual-review.md). Per-image creator, source and licence details are in [image attribution](docs/image-attribution.md). Image search is heuristic; only the reviewed entries are displayed.
+There are reviewed, locally served Wikimedia Commons images for 28 of the 53 catalogue IDs shared with the supplied image manifest, plus a project-local DRAM array schematic redrawn from the user-provided reference. Entries without a relevant automatic result are listed in [manual review](docs/image-manual-review.md). Per-image creator, source and licence details are in [image attribution](docs/image-attribution.md). Image search is heuristic; only the reviewed entries are displayed.
 
 ## Data and limitations
 

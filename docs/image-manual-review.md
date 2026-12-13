@@ -2,9 +2,9 @@
 
 Entries below have no displayed image: some searches found no relevant result, some candidates were mismatches, and nine earlier diagrams were removed because their labels were in Turkish or Japanese.
 
-The 27 rate-limited IDs were retried with a five-second delay; 18 candidates were found and 14 retained. The 22 unresolved IDs were retried with an eight-second delay; six more passed review, while a DVD+R candidate was rejected for DVD-RW. A later language review removed nine non-English diagrams. The current Explorer includes 28 images; 25 IDs remain without one.
+The 27 rate-limited IDs were retried with a five-second delay; 18 candidates were found and 14 retained. The 22 unresolved IDs were retried with an eight-second delay; six more passed review, while a DVD+R candidate was rejected for DVD-RW. A later language review removed nine non-English diagrams. The Explorer includes 29 images: 28 reviewed Commons images and a user-provided DRAM array schematic. The 25 unresolved IDs refer to the supplied Commons image manifest.
 
-- **DRAM** - Removed because the diagram contains Turkish labels. [Search Commons](https://commons.wikimedia.org/w/index.php?search=DRAM%20memory%20cell%20capacitor%20transistor%20diagram&title=Special:MediaSearch&type=image)
+- **DRAM** - The Turkish-labeled Commons candidate remains rejected; the Explorer now uses a project SVG redrawn from the user-provided English schematic.
 - **LPDDR** - No relevant image with an accepted reusable licence was found. [Search Commons](https://commons.wikimedia.org/w/index.php?search=LPDDR%20mobile%20memory%20chip%20package&title=Special:MediaSearch&type=image)
 - **GDDR** - Removed because the diagram contains Turkish labels. [Search Commons](https://commons.wikimedia.org/w/index.php?search=GDDR%20graphics%20memory%20chips%20GPU%20board&title=Special:MediaSearch&type=image)
 - **Planar NAND** - No relevant image with an accepted reusable licence was found. [Search Commons](https://commons.wikimedia.org/w/index.php?search=planar%20NAND%20flash%20memory%20cell%20cross%20section%20diagram&title=Special:MediaSearch&type=image)

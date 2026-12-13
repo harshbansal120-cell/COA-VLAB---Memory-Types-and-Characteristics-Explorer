@@ -10,6 +10,12 @@ These locally served images passed visual review for relevance and English-langu
 - Credit: http://zeptobars.ru/en/read/open-microchip-asic-what-inside-II-msp430-pic-z80
 - Search query: static random access memory chip SRAM
 
+## DRAM
+- Local file: `assets/memory-images/semiconductor_memory/dram-array-architecture.svg`
+- Source: User-provided DRAM bank and sub-array reference image, redrawn as an accessible SVG for this project.
+- Creator: Virtual Labs project.
+- Usage note: No external image source or third-party licence is claimed for this project-created redraw.
+
 ## SDRAM
 - Local file: `assets/memory-images/semiconductor_memory/sdram.jpg`
 - Source file page: https://commons.wikimedia.org/wiki/File:Crucial_1gb_SDRAM_PC133_DIMM_Memory_Module.jpg
