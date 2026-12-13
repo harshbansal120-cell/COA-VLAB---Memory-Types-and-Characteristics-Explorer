@@ -1,14 +1,12 @@
 # Image attribution and licence record
 
-These locally served images passed visual review for relevance and English-language text. Check each file page for its current licence and attribution requirements before reuse.
+Commons images listed below passed visual review for relevance and English-language text. Check each Commons file page for its current licence and attribution requirements. Project-created schematics are identified separately and do not claim an external source licence.
 
 ## SRAM
-- Local file: `assets/memory-images/semiconductor_memory/sram.jpg`
-- Source file page: https://commons.wikimedia.org/wiki/File:STM32-SEM-HD.jpg
-- Creator: ZeptoBars
-- Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
-- Credit: http://zeptobars.ru/en/read/open-microchip-asic-what-inside-II-msp430-pic-z80
-- Search query: static random access memory chip SRAM
+- Local file: `assets/memory-images/semiconductor_memory/sram-array-architecture.svg`
+- Source: User-provided SRAM cell array reference image, redrawn as an accessible SVG for this project.
+- Creator: Virtual Labs project.
+- Usage note: No external image source or third-party licence is claimed for this project-created redraw.
 
 ## DRAM
 - Local file: `assets/memory-images/semiconductor_memory/dram-array-architecture.svg`

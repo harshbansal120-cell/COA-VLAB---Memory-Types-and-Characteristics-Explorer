@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 780" role="img" aria-labelledby="title desc">
+  <title id="title">SRAM cell array architecture</title>
+  <desc id="desc">Block diagram of an SRAM array with pre-charge system, address decoder, wordlines, bitlines, timing control, write circuitry, sense amplifier and output buffers.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#263746"/></marker>
+    <marker id="arrowBlue" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0 0 9 4.5 0 9Z" fill="#2588aa"/></marker>
+    <style>
+      text{font-family:Arial,sans-serif;fill:#24323e}.label{font-size:19px}.strong{font-size:21px;font-weight:700}.block{fill:#d4f1eb;stroke:#32434d;stroke-width:1.5}.wire{fill:none;stroke:#33434c;stroke-width:1.4}.data{fill:none;stroke:#2588aa;stroke-width:2;marker-end:url(#arrowBlue)}.bus{fill:none;stroke:#33434c;stroke-width:1.4}
+    </style>
+  </defs>
+  <rect width="1120" height="780" fill="#fff"/>
+  <!-- Address and timing controls -->
+  <rect x="330" y="46" width="354" height="66" rx="3" class="block"/>
+  <text x="507" y="87" text-anchor="middle" class="strong">Pre-charge System</text>
+  <rect x="188" y="157" width="84" height="264" rx="3" class="block"/>
+  <text x="230" y="290" text-anchor="middle" class="label" transform="rotate(-90 230 290)">Address Decoder</text>
+  <rect x="753" y="157" width="84" height="264" rx="3" class="block"/>
+  <text x="795" y="290" text-anchor="middle" class="label" transform="rotate(-90 795 290)">Timing</text>
+  <!-- SRAM cell array -->
+  <rect x="330" y="157" width="354" height="264" fill="#b6b6df" stroke="#35434e" stroke-width="1.5"/>
+  <text x="507" y="286" text-anchor="middle" class="strong">SRAM Cell Array</text>
+  <text x="338" y="217" class="label">Word Lines</text>
+  <path d="M272 192H684M272 218H684M272 244H684" class="wire"/>
+  <!-- cell symbols -->
+  <g fill="#c7c8d1" stroke="#34424b" stroke-width="1.2">
+    <rect x="570" y="182" width="26" height="25"/><rect x="610" y="182" width="26" height="25"/>
+    <rect x="570" y="210" width="26" height="25"/><rect x="610" y="210" width="26" height="25"/>
+    <rect x="570" y="238" width="26" height="25"/><rect x="610" y="238" width="26" height="25"/>
+  </g>
+  <text x="535" y="263" class="label">Cell</text>
+  <text x="632" y="340" class="label" transform="rotate(-90 632 340)">Bit Lines</text>
+  <path d="M584 112V654M610 112V654M636 112V654" class="bus"/>
+  <!-- ellipses indicate omitted repeated rows/columns -->
+  <g fill="#111"><circle cx="455" cy="132" r="4"/><circle cx="476" cy="132" r="4"/><circle cx="497" cy="132" r="4"/><circle cx="455" cy="449" r="4"/><circle cx="476" cy="449" r="4"/><circle cx="497" cy="449" r="4"/><circle cx="455" cy="608" r="4"/><circle cx="476" cy="608" r="4"/><circle cx="497" cy="608" r="4"/></g>
+  <!-- timing inputs -->
+  <path d="M837 238H883" class="wire" marker-end="url(#arrow)"/><text x="892" y="244" class="label">Clock</text>
+  <path d="M837 278H883" class="wire" marker-end="url(#arrow)"/><text x="892" y="284" class="label">Enable Chip</text>
+  <path d="M837 318H883" class="wire" marker-end="url(#arrow)"/><text x="892" y="324" class="label">Read / Write</text>
+  <path d="M886 227v18h10v-18h10v18h10v-18h10v18h10v-18h10" class="wire"/>
+  <!-- lower read/write path -->
+  <rect x="330" y="485" width="354" height="58" rx="3" class="block"/>
+  <text x="507" y="522" text-anchor="middle" class="label">Write Circuitry</text>
+  <rect x="330" y="576" width="354" height="58" rx="3" class="block"/>
+  <text x="507" y="613" text-anchor="middle" class="label">Sense Amplifier</text>
+  <rect x="330" y="670" width="354" height="58" rx="3" class="block"/>
+  <text x="507" y="707" text-anchor="middle" class="label">Output Buffers</text>
+  <path d="M274 514H322" class="data"/>
+  <text x="234" y="559" class="label">Input Data</text>
+  <path d="M507 728V758" class="data"/>
+  <text x="507" y="776" text-anchor="middle" class="label">Output</text>
+  <!-- control paths -->
+  <path d="M374 112V157M403 112V157M656 112V157" class="wire"/>
+  <path d="M716 112H774V157" class="wire" marker-end="url(#arrow)"/>
+  <path d="M716 421H774V485H684" class="wire" marker-end="url(#arrow)"/>
+  <path d="M716 421H818V576H684" class="wire" marker-end="url(#arrow)"/>
+  <path d="M368 421V485M405 421V485M368 543V576M405 543V576M368 634V670M405 634V670" class="wire"/>
+  <path d="M272 390H319V514" class="wire" marker-end="url(#arrow)"/>
+</svg>
