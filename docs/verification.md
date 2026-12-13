@@ -13,7 +13,7 @@ Run `npm test` from the repository root. The dependency-free suite currently rep
 - Comparison compatibility warnings for unlike entity classes, missing latency and non-comparable endurance.
 - Quiz scoring and criterion-level recommendation results.
 
-The original pre-test and post-test banks remain at five items each in `src/app.js`. The optional classification bank contains 15 questions and selectable focused sets; answers display per-option explanations beside each question.
+The original pre-test and post-test banks remain at five items each in `src/app.js`. The optional classification bank contains 25 questions across selectable focused sets; every answer choice has an explanation shown beside its question.
 
 `node --check src/app.js`, `node --check src/data.js` and `node --check src/logic.js` pass. No browser automation dependency is installed, so interactive rendering and console behavior still need a manual browser check.
 
