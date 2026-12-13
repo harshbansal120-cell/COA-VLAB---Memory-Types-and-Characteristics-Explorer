@@ -2,6 +2,14 @@
 
 These locally served images passed a visual relevance review. Check each file page for its current licence and attribution requirements before reuse.
 
+## SRAM
+- Local file: `assets/memory-images/semiconductor_memory/sram.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:STM32-SEM-HD.jpg
+- Creator: ZeptoBars
+- Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- Credit: http://zeptobars.ru/en/read/open-microchip-asic-what-inside-II-msp430-pic-z80
+- Search query: static random access memory chip SRAM
+
 ## DRAM
 - Local file: `assets/memory-images/semiconductor_memory/dram.png`
 - Source file page: https://commons.wikimedia.org/wiki/File:DRAM_hucresinde_yuk_sizintisi_tr.svg
@@ -41,6 +49,14 @@ These locally served images passed a visual relevance review. Check each file pa
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Credit: Own work
 - Search query: erasable programmable read only memory EPROM
+
+## EEPROM
+- Local file: `assets/memory-images/read_only_programmable_memory/eeprom.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:AMIC_A290011TL-70.png
+- Creator: Trio3D
+- Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- Credit: Own work
+- Search query: EEPROM integrated circuit memory
 
 ## DDR2 SDRAM
 - Local file: `assets/memory-images/semiconductor_memory/ddr2.jpg`
@@ -97,6 +113,14 @@ These locally served images passed a visual relevance review. Check each file pa
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Credit: Own work
 - Search query: OTP programmable memory integrated circuit
+
+## Flash EEPROM
+- Local file: `assets/memory-images/semiconductor_memory/flash-eeprom.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Sinowealth-SH79F1616P-HD.jpg
+- Creator: Zeptobars; Mikhail Svarichevsky
+- Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- Credit: https://zeptobars.com/en/ https://web.archive.org/web/20240920100428/https://zeptobars.com/en/ https://s.zeptobars.com/RCA-CA3033-HD.jpg https://s.zeptobars.com/RCA-CD40163BD-HD.jpg https://s.zeptobars.com/Kwazar-K140UD1B-HD.jpg?2 https://s.zeptobars.com/mpw4-top-HD.jpg https://s.zeptobars.com/NY8A051H-HD.jpg https://s.zeptobars.com/Sinowealth-SH79F1616P-HD.jpg?2 https://s.zeptobars.com/LNK364PN-HD.jpg
+- Search query: flash memory EEPROM chip
 
 ## SLC NAND
 - Local file: `assets/memory-images/semiconductor_memory/slc-nand.png`
@@ -202,6 +226,14 @@ These locally served images passed a visual relevance review. Check each file pa
 - Credit: Own work
 - Search query: microSD memory card
 
+## eMMC
+- Local file: `assets/memory-images/storage_devices/emmc.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Nintendo_Switch_RAM_klmbg2jenb(cropped).png
+- Creator: PantheraLeo1359531
+- Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- Credit: Own work
+- Search query: eMMC storage chip
+
 ## CD-ROM
 - Local file: `assets/memory-images/optical_storage/cd-rom.png`
 - Source file page: https://commons.wikimedia.org/wiki/File:Compact_Disc.png
@@ -226,6 +258,14 @@ These locally served images passed a visual relevance review. Check each file pa
 - Credit: Transferred from en.wikipedia to Commons.
 - Search query: CD-RW rewritable compact disc
 
+## DVD-ROM
+- Local file: `assets/memory-images/optical_storage/dvd-rom.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:DVD_drive_operations.JPG
+- Creator: WDKeeper
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: DVD-ROM optical disc
+
 ## DVD-R
 - Local file: `assets/memory-images/optical_storage/dvd-r.jpg`
 - Source file page: https://commons.wikimedia.org/wiki/File:Blank_Recordable_DVD-R_Discs_underside_shallow_focus.JPG
@@ -233,6 +273,14 @@ These locally served images passed a visual relevance review. Check each file pa
 - Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
 - Credit: Own work
 - Search query: DVD-R recordable disc
+
+## Blu-ray Disc (BD-ROM)
+- Local file: `assets/memory-images/optical_storage/bd-rom.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:OD_Blu-ray_vector.svg
+- Creator: Davod
+- Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- Credit: Own work .
+- Search query: Blu-ray BD-ROM optical disc
 
 ## Blu-ray Recordable (BD-R)
 - Local file: `assets/memory-images/optical_storage/bd-r.jpg`

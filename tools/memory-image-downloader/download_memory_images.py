@@ -36,9 +36,14 @@ USER_AGENT = "MemoryTypesCharacteristicsExplorerImagePack/1.0 (educational proje
 # These first automatic hits were reviewed and found misleading; require manual selection instead.
 MANUAL_REVIEW_IDS = {"sram", "eeprom"}
 REJECTED_FILE_TITLE_PARTS = (
-    "dp3000-g3-v2-l-1080-",  # programmer machine selected for Flash EEPROM
-    "dvd_pleer.png",  # DVD player selected for the DVD-ROM medium
-    "asus_24x_dvd-rw",  # optical drive selected for the DVD-RW medium
+    "esram_1",  # person selected for SRAM
+    "eprom_chip_16504280273",  # EPROM selected for EEPROM
+    "sony_memory_stick_128mb",  # NAND flash memory stick selected for EEPROM
+    "dp3000_g3",  # programmer machine selected for Flash EEPROM
+    "dvd_pleer",  # DVD player selected for the DVD-ROM medium
+    "dvd_with_oxidised_reflective_layer",  # type-unspecified DVD selected for DVD-ROM and DVD-RW
+    "dvd_r_with_data",  # DVD+R selected for DVD-RW
+    "asus_24x_dvd_rw",  # optical drive selected for the DVD-RW medium
     "the_being_from_earth",  # movie case selected for BD-ROM
     "nintendo_switch_battery",  # battery selected for eMMC
 )
@@ -113,12 +118,14 @@ def choose_candidate(pages: list[dict[str, Any]], query: str) -> dict[str, Any] 
         if width and height and min(width, height) < 180:
             continue
         title = page.get("title", "")
-        if any(part in title.lower() for part in REJECTED_FILE_TITLE_PARTS):
+        normalized_title = re.sub(r"[^a-z0-9]+", "_", title.lower()).strip("_")
+        if any(part in normalized_title for part in REJECTED_FILE_TITLE_PARTS):
             continue
         description = get_meta(ext, "ImageDescription")
         searchable = (title + " " + description).lower()
         tokens = [t.lower() for t in re.findall(r"[a-zA-Z0-9]+", query) if len(t) > 2 and t.lower() not in {"the", "and", "for", "with", "from", "memory", "diagram", "chip", "cell", "device"}]
-        token_hits = sum(1 for token in tokens if token in searchable)
+        searchable_tokens = set(re.findall(r"[a-zA-Z0-9]+", searchable))
+        token_hits = sum(1 for token in tokens if token in searchable_tokens)
         # Relevance is more important than resolution: a large but unrelated image is not useful.
         score = token_hits * 10
         score += min(width * height, 4_000_000) / 1_000_000 if width and height else 0
@@ -191,7 +198,7 @@ def main() -> int:
         candidate = None
         used_query = ""
         errors = []
-        for query in ([] if entry["id"] in MANUAL_REVIEW_IDS else [entry["query"], *entry.get("fallbackQueries", [])]):
+        for query in ([] if entry["id"] in MANUAL_REVIEW_IDS and not args.ids else [entry["query"], *entry.get("fallbackQueries", [])]):
             for attempt in range(3):
                 try:
                     pages = search_commons(query)
@@ -249,6 +256,8 @@ def main() -> int:
                 print(f"  download failed: {exc}")
         else:
             row["notes"] = ("No suitable freely licensed image found automatically. See docs/image-manual-review.md. " + " | ".join(errors)).rstrip()
+            if entry["id"] in MANUAL_REVIEW_IDS:
+                row["notes"] += " Previous automatic image was rejected as misleading; no replacement candidate was accepted."
             print("  no suitable licensed result; marked for manual review")
         rows.append(row)
 
@@ -290,7 +299,7 @@ def main() -> int:
             if "429" in row.get("notes", ""):
                 reason = "Search or download was rate limited; retry before concluding no image is available."
             elif row.get("id") in MANUAL_REVIEW_IDS:
-                reason = "Automatic result was rejected as unrelated or misleading."
+                reason = "Replacement search found no accepted candidate; the previous automatic result was rejected as misleading."
             else:
                 reason = "No accepted result; check relevance and reusable licence filters."
             missing_lines.append(f"- **{row['name']}** ? {reason} [Search Commons](https://commons.wikimedia.org/w/index.php?search={q}&title=Special:MediaSearch&type=image)")
