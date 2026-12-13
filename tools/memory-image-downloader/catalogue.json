@@ -1,0 +1,585 @@
+[
+  {
+    "id": "sram",
+    "name": "SRAM",
+    "category": "Semiconductor Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "SRAM memory cell transistor circuit diagram",
+    "fallbackQueries": [
+      "static random access memory chip SRAM"
+    ]
+  },
+  {
+    "id": "dram",
+    "name": "DRAM",
+    "category": "Semiconductor Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "DRAM memory cell capacitor transistor diagram",
+    "fallbackQueries": [
+      "dynamic random access memory chip"
+    ]
+  },
+  {
+    "id": "sdram",
+    "name": "SDRAM",
+    "category": "Semiconductor Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "SDRAM DIMM memory module",
+    "fallbackQueries": [
+      "synchronous dynamic random access memory diagram"
+    ]
+  },
+  {
+    "id": "rom",
+    "name": "ROM",
+    "category": "Read-only & Programmable Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "read only memory ROM semiconductor chip",
+    "fallbackQueries": [
+      "ROM memory chip package"
+    ]
+  },
+  {
+    "id": "prom",
+    "name": "PROM",
+    "category": "Read-only & Programmable Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "programmable read only memory PROM chip",
+    "fallbackQueries": [
+      "PROM memory integrated circuit"
+    ]
+  },
+  {
+    "id": "eprom",
+    "name": "EPROM",
+    "category": "Read-only & Programmable Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "EPROM ultraviolet erasable memory chip quartz window",
+    "fallbackQueries": [
+      "erasable programmable read only memory EPROM"
+    ]
+  },
+  {
+    "id": "eeprom",
+    "name": "EEPROM",
+    "category": "Read-only & Programmable Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "EEPROM electrically erasable memory chip",
+    "fallbackQueries": [
+      "EEPROM integrated circuit memory"
+    ]
+  },
+  {
+    "id": "ddr2",
+    "name": "DDR2 SDRAM",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "ddr",
+    "query": "DDR2 SDRAM DIMM memory module",
+    "fallbackQueries": [
+      "DDR2 RAM module"
+    ]
+  },
+  {
+    "id": "ddr3",
+    "name": "DDR3 SDRAM",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "ddr",
+    "query": "DDR3 SDRAM DIMM memory module",
+    "fallbackQueries": [
+      "DDR3 RAM module"
+    ]
+  },
+  {
+    "id": "ddr4",
+    "name": "DDR4 SDRAM",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "ddr",
+    "query": "DDR4 SDRAM DIMM memory module",
+    "fallbackQueries": [
+      "DDR4 RAM module"
+    ]
+  },
+  {
+    "id": "ddr5",
+    "name": "DDR5 SDRAM",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "ddr",
+    "query": "DDR5 SDRAM DIMM memory module",
+    "fallbackQueries": [
+      "DDR5 RAM module"
+    ]
+  },
+  {
+    "id": "lpddr",
+    "name": "LPDDR",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "dram",
+    "query": "LPDDR mobile memory chip package",
+    "fallbackQueries": [
+      "low power DDR memory chip"
+    ]
+  },
+  {
+    "id": "gddr",
+    "name": "GDDR",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "dram",
+    "query": "GDDR graphics memory chips GPU board",
+    "fallbackQueries": [
+      "graphics double data rate memory"
+    ]
+  },
+  {
+    "id": "hbm",
+    "name": "HBM",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "dram",
+    "query": "HBM high bandwidth memory stacked DRAM package diagram",
+    "fallbackQueries": [
+      "high bandwidth memory stacked DRAM chip"
+    ]
+  },
+  {
+    "id": "otp-rom",
+    "name": "OTP ROM",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "prom",
+    "query": "one time programmable ROM OTP memory chip",
+    "fallbackQueries": [
+      "OTP programmable memory integrated circuit"
+    ]
+  },
+  {
+    "id": "flash-eeprom",
+    "name": "Flash EEPROM",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "eeprom",
+    "query": "flash EEPROM memory cell block erase diagram",
+    "fallbackQueries": [
+      "flash memory EEPROM chip"
+    ]
+  },
+  {
+    "id": "planar-nand",
+    "name": "Planar NAND",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "nand",
+    "query": "planar NAND flash memory cell cross section diagram",
+    "fallbackQueries": [
+      "2D NAND flash cell structure"
+    ]
+  },
+  {
+    "id": "3d-nand",
+    "name": "3D NAND",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "nand",
+    "query": "3D NAND vertical stacked memory cell diagram",
+    "fallbackQueries": [
+      "3D NAND flash memory chip cross section"
+    ]
+  },
+  {
+    "id": "slc-nand",
+    "name": "SLC NAND",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "nand",
+    "query": "SLC NAND single level cell flash memory diagram",
+    "fallbackQueries": [
+      "SLC MLC TLC QLC NAND cell comparison"
+    ]
+  },
+  {
+    "id": "mlc-nand",
+    "name": "MLC NAND",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "nand",
+    "query": "MLC NAND multi level cell flash memory diagram",
+    "fallbackQueries": [
+      "SLC MLC TLC QLC NAND cell comparison"
+    ]
+  },
+  {
+    "id": "tlc-nand",
+    "name": "TLC NAND",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "nand",
+    "query": "TLC NAND triple level cell flash memory diagram",
+    "fallbackQueries": [
+      "SLC MLC TLC QLC NAND cell comparison"
+    ]
+  },
+  {
+    "id": "qlc-nand",
+    "name": "QLC NAND",
+    "category": "Semiconductor Memory",
+    "entityKind": "memory-variant",
+    "parentId": "nand",
+    "query": "QLC NAND quad level cell flash memory diagram",
+    "fallbackQueries": [
+      "SLC MLC TLC QLC NAND cell comparison"
+    ]
+  },
+  {
+    "id": "mram",
+    "name": "MRAM",
+    "category": "Emerging Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "MRAM magnetic tunnel junction memory cell diagram",
+    "fallbackQueries": [
+      "magnetoresistive RAM MTJ cell illustration"
+    ]
+  },
+  {
+    "id": "stt-mram",
+    "name": "STT-MRAM",
+    "category": "Emerging Memory",
+    "entityKind": "memory-variant",
+    "parentId": "mram",
+    "query": "STT MRAM spin transfer torque magnetic tunnel junction diagram",
+    "fallbackQueries": [
+      "spin transfer torque MRAM cell"
+    ]
+  },
+  {
+    "id": "feram",
+    "name": "FeRAM / FRAM",
+    "category": "Emerging Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "FeRAM ferroelectric RAM memory cell capacitor diagram",
+    "fallbackQueries": [
+      "ferroelectric memory cell structure"
+    ]
+  },
+  {
+    "id": "pcm",
+    "name": "PCM / PRAM",
+    "category": "Emerging Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "phase change memory PCM cell architecture diagram",
+    "fallbackQueries": [
+      "phase change memory amorphous crystalline cell"
+    ]
+  },
+  {
+    "id": "reram",
+    "name": "ReRAM / RRAM",
+    "category": "Emerging Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "ReRAM resistive random access memory cell diagram",
+    "fallbackQueries": [
+      "resistive switching memory cell illustration"
+    ]
+  },
+  {
+    "id": "cbram",
+    "name": "CBRAM",
+    "category": "Emerging Memory",
+    "entityKind": "physical-technology",
+    "parentId": null,
+    "query": "CBRAM conductive bridge random access memory cell diagram",
+    "fallbackQueries": [
+      "conductive filament memory cell diagram"
+    ]
+  },
+  {
+    "id": "cpu-registers",
+    "name": "CPU Registers",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": null,
+    "query": "CPU processor registers architecture diagram",
+    "fallbackQueries": [
+      "processor register organization diagram"
+    ]
+  },
+  {
+    "id": "register-file",
+    "name": "Register File",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": "cpu-registers",
+    "query": "processor register file circuit block diagram",
+    "fallbackQueries": [
+      "register file architecture computer organization"
+    ]
+  },
+  {
+    "id": "l1-cache",
+    "name": "L1 Cache",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": "cache",
+    "query": "L1 cache CPU processor diagram",
+    "fallbackQueries": [
+      "CPU L1 cache architecture"
+    ]
+  },
+  {
+    "id": "l2-cache",
+    "name": "L2 Cache",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": "cache",
+    "query": "L2 cache CPU processor diagram",
+    "fallbackQueries": [
+      "CPU L2 cache architecture"
+    ]
+  },
+  {
+    "id": "l3-cache",
+    "name": "L3 Cache",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": "cache",
+    "query": "L3 cache processor shared cache diagram",
+    "fallbackQueries": [
+      "CPU L3 cache architecture"
+    ]
+  },
+  {
+    "id": "l1-instruction-cache",
+    "name": "L1 Instruction Cache",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": "cache",
+    "query": "L1 instruction cache processor diagram",
+    "fallbackQueries": [
+      "instruction cache CPU architecture"
+    ]
+  },
+  {
+    "id": "l1-data-cache",
+    "name": "L1 Data Cache",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": "cache",
+    "query": "L1 data cache processor diagram",
+    "fallbackQueries": [
+      "data cache CPU architecture"
+    ]
+  },
+  {
+    "id": "virtual-memory",
+    "name": "Virtual Memory",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": null,
+    "query": "virtual memory paging virtual to physical address translation diagram",
+    "fallbackQueries": [
+      "virtual memory page table TLB diagram"
+    ]
+  },
+  {
+    "id": "buffer-memory",
+    "name": "Buffer Memory",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": null,
+    "query": "computer data buffer memory block diagram",
+    "fallbackQueries": [
+      "input output buffer computer architecture diagram"
+    ]
+  },
+  {
+    "id": "cache-hierarchy",
+    "name": "Cache Hierarchy",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": "cache",
+    "query": "CPU memory cache hierarchy L1 L2 L3 RAM diagram",
+    "fallbackQueries": [
+      "computer memory hierarchy pyramid diagram"
+    ]
+  },
+  {
+    "id": "storage-hierarchy",
+    "name": "Storage Hierarchy",
+    "category": "Memory Architectures & Systems",
+    "entityKind": "architecture-concept",
+    "parentId": null,
+    "query": "computer storage hierarchy registers cache RAM SSD hard disk tape pyramid",
+    "fallbackQueries": [
+      "memory storage hierarchy pyramid computer architecture"
+    ]
+  },
+  {
+    "id": "ssd",
+    "name": "Solid-State Drive",
+    "category": "Storage Devices",
+    "entityKind": "storage-device",
+    "parentId": "nand",
+    "query": "solid state drive SSD opened circuit board NAND chips",
+    "fallbackQueries": [
+      "SSD storage device internal components"
+    ]
+  },
+  {
+    "id": "sd-card",
+    "name": "SD Card",
+    "category": "Storage Devices",
+    "entityKind": "storage-device",
+    "parentId": "nand",
+    "query": "SD memory card",
+    "fallbackQueries": [
+      "Secure Digital SD card storage"
+    ]
+  },
+  {
+    "id": "microsd-card",
+    "name": "microSD Card",
+    "category": "Storage Devices",
+    "entityKind": "storage-device",
+    "parentId": "nand",
+    "query": "microSD memory card",
+    "fallbackQueries": [
+      "micro SD flash storage card"
+    ]
+  },
+  {
+    "id": "emmc",
+    "name": "eMMC",
+    "category": "Storage Devices",
+    "entityKind": "storage-device",
+    "parentId": "nand",
+    "query": "eMMC embedded multimedia card memory chip package",
+    "fallbackQueries": [
+      "eMMC storage chip"
+    ]
+  },
+  {
+    "id": "ufs",
+    "name": "UFS",
+    "category": "Storage Devices",
+    "entityKind": "storage-device",
+    "parentId": "nand",
+    "query": "UFS Universal Flash Storage memory chip package",
+    "fallbackQueries": [
+      "UFS mobile storage chip"
+    ]
+  },
+  {
+    "id": "cd-rom",
+    "name": "CD-ROM",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "CD ROM compact disc optical media",
+    "fallbackQueries": [
+      "compact disc CD-ROM"
+    ]
+  },
+  {
+    "id": "cd-r",
+    "name": "CD-R",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "CD-R recordable compact disc",
+    "fallbackQueries": [
+      "recordable CD disc"
+    ]
+  },
+  {
+    "id": "cd-rw",
+    "name": "CD-RW",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "CD-RW rewritable compact disc",
+    "fallbackQueries": [
+      "rewritable CD disc"
+    ]
+  },
+  {
+    "id": "dvd-rom",
+    "name": "DVD-ROM",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "DVD-ROM optical disc",
+    "fallbackQueries": [
+      "DVD read only disc"
+    ]
+  },
+  {
+    "id": "dvd-r",
+    "name": "DVD-R",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "DVD-R recordable disc",
+    "fallbackQueries": [
+      "recordable DVD media"
+    ]
+  },
+  {
+    "id": "dvd-rw",
+    "name": "DVD-RW",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "DVD-RW rewritable disc",
+    "fallbackQueries": [
+      "rewritable DVD media"
+    ]
+  },
+  {
+    "id": "bd-rom",
+    "name": "Blu-ray Disc (BD-ROM)",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "Blu-ray BD-ROM optical disc",
+    "fallbackQueries": [
+      "Blu-ray disc media"
+    ]
+  },
+  {
+    "id": "bd-r",
+    "name": "Blu-ray Recordable (BD-R)",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "BD-R recordable Blu-ray disc",
+    "fallbackQueries": [
+      "recordable Blu-ray media"
+    ]
+  },
+  {
+    "id": "bd-re",
+    "name": "Blu-ray Rewritable (BD-RE)",
+    "category": "Optical Storage",
+    "entityKind": "optical-media",
+    "parentId": null,
+    "query": "BD-RE rewritable Blu-ray disc",
+    "fallbackQueries": [
+      "rewritable Blu-ray media"
+    ]
+  }
+]

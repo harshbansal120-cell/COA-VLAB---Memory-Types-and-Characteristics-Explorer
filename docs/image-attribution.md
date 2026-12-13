@@ -1,0 +1,147 @@
+# Image attribution and licence record
+
+The images below were visually reviewed for relevance and downloaded from Wikimedia Commons. Check each source file page for the licence and attribution requirements before reuse.
+
+## DRAM
+- Local file: `assets/memory-images/semiconductor_memory/dram.svg`
+- Source file page: https://commons.wikimedia.org/wiki/File:DRAM_hucresinde_yuk_sizintisi_tr.svg
+- Creator: Oğuz Ergin
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work . Based on: U. Drepper, What Every Programmer Should Know About Memory , 2007, section 2.1.2. J. A. Halderman et al., "Lest We Remember: Cold Boot Attacks on Encryption Keys", USENIX Security 2008, p. 49 (ground states). Generator: Python script writing SVG directly, font DejaVu Sans.
+- Search query: DRAM memory cell capacitor transistor diagram
+
+## SDRAM
+- Local file: `assets/memory-images/semiconductor_memory/sdram.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Crucial_1gb_SDRAM_PC133_DIMM_Memory_Module.jpg
+- Creator: Matt Kieffer
+- Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- Credit: https://www.flickr.com/photos/mattkieffer/3242427292/
+- Search query: SDRAM DIMM memory module
+
+## ROM
+- Local file: `assets/memory-images/read_only_programmable_memory/rom.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:TMM24128AP.jpg
+- Creator: Mister rf
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: ROM memory chip package
+
+## PROM
+- Local file: `assets/memory-images/read_only_programmable_memory/prom.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:MK38P70_and_MBM2716.jpg
+- Creator: Mister rf
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: programmable read only memory PROM chip
+
+## EPROM
+- Local file: `assets/memory-images/read_only_programmable_memory/eprom.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:EPROM_Chip.jpg
+- Creator: WestonChants
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: erasable programmable read only memory EPROM
+
+## DDR2 SDRAM
+- Local file: `assets/memory-images/semiconductor_memory/ddr2.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Corsair_CM2X1024-6400C5DHX_20080221.jpg
+- Creator: Victorrocha
+- Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
+- Credit: Own work
+- Search query: DDR2 SDRAM DIMM memory module
+
+## DDR3 SDRAM
+- Local file: `assets/memory-images/semiconductor_memory/ddr3.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:MT36JSF1G72PZ-1G9K1HE.jpg
+- Creator: Mister rf
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: DDR3 SDRAM DIMM memory module
+
+## DDR4 SDRAM
+- Local file: `assets/memory-images/semiconductor_memory/ddr4.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png
+- Creator: PantheraLeo1359531
+- Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- Credit: Own work
+- Search query: DDR4 SDRAM DIMM memory module
+
+## DDR5 SDRAM
+- Local file: `assets/memory-images/semiconductor_memory/ddr5.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Ramaxel_16_GB_DDR5-5600_SO-DIMM_memory_module.jpg
+- Creator: ITEagle Europe - Sebastiaan Broekhoven
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: DDR5 SDRAM DIMM memory module
+
+## GDDR
+- Local file: `assets/memory-images/semiconductor_memory/gddr.svg`
+- Source file page: https://commons.wikimedia.org/wiki/File:GDDR6_bellek_yolu_ve_bant_genisligi_tr.svg
+- Creator: Oğuz Ergin
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work . Example from: W. Spirkl (Micron), "GDDR Memory Enabling AI and High Performance Compute", GTC 2019, slides 11-12.
+- Search query: graphics double data rate memory
+
+## HBM
+- Local file: `assets/memory-images/semiconductor_memory/hbm.webp`
+- Source file page: https://commons.wikimedia.org/wiki/File:AI_Accelerator_card.webp
+- Creator: Wikideas1
+- Licence: CC0 (http://creativecommons.org/publicdomain/zero/1.0/deed.en)
+- Credit: Own work designed and rendered with Blender https://sketchfab.com/3d-models/computer-cooler-pc-fan-50adf2b7b06f42588825ab7f31f7ca87#download
+- Search query: high bandwidth memory stacked DRAM chip
+
+## ReRAM / RRAM
+- Local file: `assets/memory-images/emerging_memory/reram.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:ReRAM_structure.jpg
+- Creator: Okapia2
+- Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- Credit: described by Power Point2007
+- Search query: ReRAM resistive random access memory cell diagram
+
+## SD Card
+- Local file: `assets/memory-images/storage_devices/sd-card.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:SAMSUNG_SD_CARD_PRO_PLUS_512_GB_(2021_EDITION)_FRONT.jpg
+- Creator: Dinkun Chen
+- Licence: CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0)
+- Credit: Own work
+- Search query: SD memory card
+
+## microSD Card
+- Local file: `assets/memory-images/storage_devices/microsd-card.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Card-Adapter_microSD_auf_xD-Picture_Card_(Vorderseite).jpg
+- Creator: P ev
+- Licence: CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+- Credit: Own work
+- Search query: microSD memory card
+
+## eMMC
+- Local file: `assets/memory-images/storage_devices/emmc.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Nintendo_Switch_battery.png
+- Creator: PantheraLeo1359531
+- Licence: CC BY 4.0 (https://creativecommons.org/licenses/by/4.0)
+- Credit: Own work
+- Search query: eMMC storage chip
+
+## CD-ROM
+- Local file: `assets/memory-images/optical_storage/cd-rom.png`
+- Source file page: https://commons.wikimedia.org/wiki/File:Compact_Disc.png
+- Creator: liamz2r
+- Licence: Public domain 
+- Credit: Own work
+- Search query: CD ROM compact disc optical media
+
+## CD-R
+- Local file: `assets/memory-images/optical_storage/cd-r.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Compact_Disc_Recordable_(3866059494).jpg
+- Creator: Javier Rodríguez from Palma de Mallorca, España
+- Licence: CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
+- Credit: Compact Disc Recordable
+- Search query: CD-R recordable compact disc
+
+## CD-RW
+- Local file: `assets/memory-images/optical_storage/cd-rw.jpg`
+- Source file page: https://commons.wikimedia.org/wiki/File:Philips_700MB_80min_CD-RW_20060724.jpg
+- Creator: The original uploader was EddieBernard at English Wikipedia .
+- Licence: CC BY-SA 2.5 (https://creativecommons.org/licenses/by-sa/2.5)
+- Credit: Transferred from en.wikipedia to Commons.
+- Search query: CD-RW rewritable compact disc

@@ -1,0 +1,166 @@
+{
+  "images": {
+    "dram": {
+      "name": "DRAM",
+      "src": "assets/memory-images/semiconductor_memory/dram.svg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:DRAM_hucresinde_yuk_sizintisi_tr.svg",
+      "creator": "Oğuz Ergin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work . Based on: U. Drepper, What Every Programmer Should Know About Memory , 2007, section 2.1.2. J. A. Halderman et al., \"Lest We Remember: Cold Boot Attacks on Encryption Keys\", USENIX Security 2008, p. 49 (ground states). Generator: Python script writing SVG directly, font DejaVu Sans."
+    },
+    "sdram": {
+      "name": "SDRAM",
+      "src": "assets/memory-images/semiconductor_memory/sdram.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Crucial_1gb_SDRAM_PC133_DIMM_Memory_Module.jpg",
+      "creator": "Matt Kieffer",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://www.flickr.com/photos/mattkieffer/3242427292/"
+    },
+    "rom": {
+      "name": "ROM",
+      "src": "assets/memory-images/read_only_programmable_memory/rom.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:TMM24128AP.jpg",
+      "creator": "Mister rf",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "prom": {
+      "name": "PROM",
+      "src": "assets/memory-images/read_only_programmable_memory/prom.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:MK38P70_and_MBM2716.jpg",
+      "creator": "Mister rf",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "eprom": {
+      "name": "EPROM",
+      "src": "assets/memory-images/read_only_programmable_memory/eprom.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:EPROM_Chip.jpg",
+      "creator": "WestonChants",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "ddr2": {
+      "name": "DDR2 SDRAM",
+      "src": "assets/memory-images/semiconductor_memory/ddr2.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Corsair_CM2X1024-6400C5DHX_20080221.jpg",
+      "creator": "Victorrocha",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "Own work"
+    },
+    "ddr3": {
+      "name": "DDR3 SDRAM",
+      "src": "assets/memory-images/semiconductor_memory/ddr3.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:MT36JSF1G72PZ-1G9K1HE.jpg",
+      "creator": "Mister rf",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "ddr4": {
+      "name": "DDR4 SDRAM",
+      "src": "assets/memory-images/semiconductor_memory/ddr4.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png",
+      "creator": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Own work"
+    },
+    "ddr5": {
+      "name": "DDR5 SDRAM",
+      "src": "assets/memory-images/semiconductor_memory/ddr5.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Ramaxel_16_GB_DDR5-5600_SO-DIMM_memory_module.jpg",
+      "creator": "ITEagle Europe - Sebastiaan Broekhoven",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "gddr": {
+      "name": "GDDR",
+      "src": "assets/memory-images/semiconductor_memory/gddr.svg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:GDDR6_bellek_yolu_ve_bant_genisligi_tr.svg",
+      "creator": "Oğuz Ergin",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work . Example from: W. Spirkl (Micron), \"GDDR Memory Enabling AI and High Performance Compute\", GTC 2019, slides 11-12."
+    },
+    "hbm": {
+      "name": "HBM",
+      "src": "assets/memory-images/semiconductor_memory/hbm.webp",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:AI_Accelerator_card.webp",
+      "creator": "Wikideas1",
+      "license": "CC0",
+      "licenseURL": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "credit": "Own work designed and rendered with Blender https://sketchfab.com/3d-models/computer-cooler-pc-fan-50adf2b7b06f42588825ab7f31f7ca87#download"
+    },
+    "reram": {
+      "name": "ReRAM / RRAM",
+      "src": "assets/memory-images/emerging_memory/reram.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:ReRAM_structure.jpg",
+      "creator": "Okapia2",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "described by Power Point2007"
+    },
+    "sd-card": {
+      "name": "SD Card",
+      "src": "assets/memory-images/storage_devices/sd-card.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:SAMSUNG_SD_CARD_PRO_PLUS_512_GB_(2021_EDITION)_FRONT.jpg",
+      "creator": "Dinkun Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "Own work"
+    },
+    "microsd-card": {
+      "name": "microSD Card",
+      "src": "assets/memory-images/storage_devices/microsd-card.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Card-Adapter_microSD_auf_xD-Picture_Card_(Vorderseite).jpg",
+      "creator": "P ev",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "Own work"
+    },
+    "emmc": {
+      "name": "eMMC",
+      "src": "assets/memory-images/storage_devices/emmc.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Nintendo_Switch_battery.png",
+      "creator": "PantheraLeo1359531",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "Own work"
+    },
+    "cd-rom": {
+      "name": "CD-ROM",
+      "src": "assets/memory-images/optical_storage/cd-rom.png",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Compact_Disc.png",
+      "creator": "liamz2r",
+      "license": "Public domain",
+      "licenseURL": "",
+      "credit": "Own work"
+    },
+    "cd-r": {
+      "name": "CD-R",
+      "src": "assets/memory-images/optical_storage/cd-r.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Compact_Disc_Recordable_(3866059494).jpg",
+      "creator": "Javier Rodríguez from Palma de Mallorca, España",
+      "license": "CC BY-SA 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "Compact Disc Recordable"
+    },
+    "cd-rw": {
+      "name": "CD-RW",
+      "src": "assets/memory-images/optical_storage/cd-rw.jpg",
+      "commonsFilePage": "https://commons.wikimedia.org/wiki/File:Philips_700MB_80min_CD-RW_20060724.jpg",
+      "creator": "The original uploader was EddieBernard at English Wikipedia .",
+      "license": "CC BY-SA 2.5",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/2.5",
+      "credit": "Transferred from en.wikipedia to Commons."
+    }
+  }
+}

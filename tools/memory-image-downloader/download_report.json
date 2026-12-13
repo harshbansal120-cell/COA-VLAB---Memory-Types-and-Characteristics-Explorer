@@ -1,0 +1,11 @@
+{
+  "catalogueEntriesAttempted": 53,
+  "imagesDownloaded": 18,
+  "missingOrFailed": 35,
+  "visuallyRejected": [
+    "sram",
+    "eeprom"
+  ],
+  "outputDirectory": "assets/memory-images",
+  "attributionFile": "docs/image-attribution.csv"
+}

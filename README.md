@@ -31,6 +31,10 @@ Requires Node.js 18 or later. Run `npm test`. To serve locally, use `npx serve .
 
 No build step or runtime framework is used. The app is static HTML, CSS and vanilla JavaScript modules.
 
+## Catalogue images
+
+There are reviewed, locally served Wikimedia Commons images for 18 of the 53 catalogue IDs shared with the supplied image manifest. Entries without a relevant automatic result are listed in [manual review](docs/image-manual-review.md). Per-image creator, source and licence details are in [image attribution](docs/image-attribution.md). Image search is heuristic; only the reviewed entries are displayed.
+
 ## Data and limitations
 
 `src/data.js` is the only catalog and timeline source. Records preserve backward-compatible fields while adding `entityKind`, `parentId`, `aliases`, `maturity`, richer source objects and optional technical details. `null` is used when a scalar value is not responsibly comparable. The new records intentionally avoid fabricated latency, endurance, density, energy and cost values. Product-specific DDR voltage/timing/bandwidth, emerging-memory performance, optical capacity and SSD interface performance require matching standards or device datasheets and are not represented as universal figures. The timeline is a sourced set of milestones, not a complete history. See [database notes](docs/memory-database.md), [references](docs/references.md) and [project report](docs/report.md).
