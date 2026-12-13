@@ -21,7 +21,7 @@ The single `src/data.js` catalog contains 65 records:
 
 The count is by entity class; an architecture, memory variant or storage product is not counted as a new physical cell technology. Historical core and bubble memory are included among added physical technologies and labeled obsolete/historical.
 
-The Explorer includes reviewed, English-labelled local images for 27 of the 53 catalog IDs shared with the supplied image manifest, plus project-created DRAM and SRAM array schematics redrawn from user-provided references. The other 24 manifest entries are documented in the manual-review list.
+The Explorer includes reviewed, English-labelled local images for 27 of the 53 catalog IDs shared with the supplied image manifest, plus project-created DRAM, SRAM and 3D NAND schematics redrawn from user-provided references. The other 23 manifest entries are documented in the manual-review list.
 
 ## Implementation
 

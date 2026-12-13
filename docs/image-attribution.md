@@ -14,6 +14,12 @@ Commons images listed below passed visual review for relevance and English-langu
 - Creator: Virtual Labs project.
 - Usage note: No external image source or third-party licence is claimed for this project-created redraw.
 
+## 3D NAND
+- Local file: `assets/memory-images/semiconductor_memory/3d-nand-architecture.svg`
+- Source: User-provided 3D NAND architecture reference image, redrawn as an accessible SVG for this project.
+- Creator: Virtual Labs project.
+- Usage note: No external image source or third-party licence is claimed for this project-created redraw.
+
 ## SDRAM
 - Local file: `assets/memory-images/semiconductor_memory/sdram.jpg`
 - Source file page: https://commons.wikimedia.org/wiki/File:Crucial_1gb_SDRAM_PC133_DIMM_Memory_Module.jpg
